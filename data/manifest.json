@@ -1,0 +1,72 @@
+{
+  "version": "2.0-Biochemistry-TDMD-ChEMBL-VirtualCell",
+  "duckdb_tables": {
+    "mirna_precursors": 1861,
+    "mirna_mature": 2789,
+    "human_genes_molecular_atlas": 77114,
+    "validated_mirna_target_kinetics": 1398676,
+    "validated_mre_grch38_duplexes": 1439025,
+    "normal_organs_mirna": 14860,
+    "tcga_33cancers_mirna": 23776,
+    "upstream_chipseq_regulome": 592060,
+    "chromatin_feedback_loops": 48051,
+    "string_physical_complexes": 210667,
+    "human_tdmd_chimeric_triggers": 3478
+  },
+  "stage1": {
+    "human_precursor_mirnas": 1861,
+    "human_mature_mirnas": 2789,
+    "human_genes_grch38": 77114,
+    "validated_mirna_target_pairs": 1398676,
+    "unique_mature_mirnas_with_validated_targets": 1765,
+    "unique_validated_human_target_genes": 18693,
+    "mapped_grch38_mre_duplexes": 1439025,
+    "empirical_human_4su_halflives": 198,
+    "empirical_mammalian_5eu_halflives": 105,
+    "total_empirically_measured_mirna_halflives": 303,
+    "vienna_precursor_structures_folded": 1861,
+    "empirical_4su_5eu_mirna_halflives": 363,
+    "human_zswim8_tdmd_profiled_mirnas": 573,
+    "human_zswim8_tdmd_substrates": 42,
+    "mirnas_with_3prime_tailing_stoichiometry": 286
+  },
+  "stage2": {
+    "human_reviewed_proteins": 20430,
+    "proteins_with_experimental_pdb": 8969,
+    "proteins_with_alphafold_plddt": 20278,
+    "targets_with_approved_drugs_chembl": 1047,
+    "targets_with_chemical_probes": 676,
+    "targets_with_clinicaltrials_nct": 1909,
+    "targets_with_opentargets_disease_associations": 19777,
+    "proteins_with_biopython_pI_gravy_instability": 19888,
+    "enzymes_with_ec_classification": 4573,
+    "enzymes_with_parsed_Km_uM": 1292,
+    "targets_with_quantitative_chembl_nM_potency": 4858,
+    "targets_with_sub100nM_potent_ligands": 3230,
+    "targets_with_tractability_buckets": 17038
+  },
+  "stage3": {
+    "tcga_quantified_mature_mirnas": 743,
+    "normal_solid_organ_cohorts": 20,
+    "mirna_x_cancer_profiles_33cancers": 23776,
+    "significant_tumor_vs_normal_pairs_q05": 8344,
+    "significant_cpg_silenced_mirna_cancer_pairs_q05": 2742,
+    "significant_cox_OS_mirna_cancer_pairs_q05": 1527,
+    "validated_edges_with_tcga_spearman": 1020247,
+    "validated_edges_anticorrelated_pancan_q05": 407845,
+    "cptac_quantified_human_proteins": 13497
+  },
+  "stage4": {
+    "upstream_chipseq_mir_tf_interactions": 592060,
+    "mir_genes_with_chipseq_regulators": 1824,
+    "direct_chromatin_bound_tf_mirna_feedback_loops": 48051,
+    "strong_reporter_chromatin_feedback_loops": 1346,
+    "string_v12_human_physical_complex_edges": 210667,
+    "empirical_human_mrna_halflives_mapped": 18927,
+    "empirical_human_protein_halflives_mapped": 9247,
+    "validated_mirna_target_kinetics_modeled": 1398676,
+    "mrna_halflives_mcf7_breast_4su": 7224,
+    "genes_with_3utr_decay_motifs": 19595,
+    "human_only_silac_protein_halflives": 7112
+  }
+}
