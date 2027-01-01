@@ -135,8 +135,8 @@ def main() -> None:
   .nav-tabs {{ display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; }}
   .nav-tabs::-webkit-scrollbar {{ display: none; }}
   .nav-tab {{
-    border: none; background: transparent; padding: 7px 12px; border-radius: 999px;
-    font-family: var(--sans); font-size: 13px; font-weight: 500; color: var(--ink-2);
+    border: none; background: transparent; padding: 6px 10px; border-radius: 999px;
+    font-family: var(--sans); font-size: 12.4px; font-weight: 500; color: var(--ink-2);
     cursor: pointer; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease;
   }}
   .nav-tab:hover {{ background: var(--subtle); color: var(--ink); }}
@@ -348,13 +348,13 @@ def main() -> None:
       <span class="ver-pill">v3.0.0</span>
     </div>
     <nav class="nav-tabs" id="topNavTabs">
-      <button class="nav-tab active" data-tab="vc">Virtual Cell (RK4)</button>
-      <button class="nav-tab" data-tab="struct3d">3D AGO2 &amp; Target</button>
-      <button class="nav-tab" data-tab="targets">Targetome, DepMap &amp; ChEMBL</button>
-      <button class="nav-tab" data-tab="rna">RNA Folding &amp; TDMD</button>
-      <button class="nav-tab" data-tab="tcga">32 Cancers &amp; Regulome</button>
-      <button class="nav-tab" data-tab="bench">Dynamic Lab Bench</button>
-      <button class="nav-tab" data-tab="eq">Equations, API v3 &amp; Figures</button>
+      <button class="nav-tab active" data-tab="vc">Virtual Cell</button>
+      <button class="nav-tab" data-tab="struct3d">3D Structures</button>
+      <button class="nav-tab" data-tab="targets">Targetome &amp; Drugs</button>
+      <button class="nav-tab" data-tab="rna">RNA &amp; TDMD</button>
+      <button class="nav-tab" data-tab="tcga">TCGA &amp; Regulome</button>
+      <button class="nav-tab" data-tab="bench">Lab Bench</button>
+      <button class="nav-tab" data-tab="eq">Equations &amp; API</button>
     </nav>
     <div class="top-links">
       <a href="manual.html" target="_blank" rel="noopener">Manual</a>
@@ -384,7 +384,7 @@ def main() -> None:
 
     <div class="quick-row">
       <button class="chip" data-preset="hsa-miR-130a-3p|TGFBR1|vc">hsa-miR-130a-3p &rarr; TGFBR1 (0.14 nM)</button>
-      <button class="chip" data-preset="hsa-miR-155-5p||vc">hsa-miR-155-5p (HeLa GSE140217 + Ribo-seq)</button>
+      <button class="chip" data-preset="hsa-miR-155-5p|USP8|vc">hsa-miR-155-5p &rarr; USP8 (HeLa + Ribo-seq)</button>
       <button class="chip" data-preset="hsa-miR-7-5p||rna">hsa-miR-7-5p (ZSWIM8 TDMD / LINC00632)</button>
       <button class="chip" data-preset="hsa-let-7a-5p|KRAS|vc">hsa-let-7a-5p &rarr; KRAS</button>
       <button class="chip" data-preset="hsa-miR-130a-3p|TGFBR1|struct3d">3D AGO2-RISC (4W5N) + Target</button>
@@ -1118,7 +1118,11 @@ const SECTION_GUIDES = {guides_json};
         const nmTag = g.ic50 !== undefined && g.ic50 <= 100 ? ` • ${{g.ic50}}nM` : '';
         return `<option value="${{esc(t.sym)}}" ${{t.sym.toUpperCase() === curTargetSym.toUpperCase() ? 'selected' : ''}}>${{esc(t.sym)}} (Kd=${{fmt(t.kd,1)}}pM, mRNA ${{fmt(t.tm0,1)}}->${{fmt(t.tm1,1)}}h${{empTag}}${{nmTag}})</option>`;
       }}).join('');
-      molSel.innerHTML = optList.slice(0, 200).map(t => {{
+      const molOpts = optList.slice(0, 300);
+      if (!molOpts.some(x => x.sym.toUpperCase() === curTargetSym.toUpperCase()) && activeTgts[selIdx]) {{
+        molOpts.unshift(activeTgts[selIdx]);
+      }}
+      molSel.innerHTML = molOpts.map(t => {{
         const g = GENES[t.sym] || {{}};
         return `<option value="${{esc(t.sym)}}" ${{t.sym.toUpperCase() === curTargetSym.toUpperCase() ? 'selected' : ''}}>${{esc(t.sym)}} (${{g.pdb || g.uacc || 'AF'}})</option>`;
       }}).join('');
