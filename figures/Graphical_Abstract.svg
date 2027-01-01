@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 420" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00709b"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c5221f"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="420" rx="16" fill="url(#bgGrad)" stroke="#dadce0" stroke-width="1.5"/>
+
+  <!-- Title Header -->
+  <text x="28" y="38" font-size="19" font-weight="700" fill="#202124">HumanMiRNomeAtlas (v3.0.0) — Dynamic Biochemical, Structural, Turnover &amp; Coupled RK4 Virtual Cell Architecture</text>
+  <text x="28" y="60" font-size="12.5" fill="#5f6368">1,861 Folded Precursor MIR Genes &bull; 2,789 Mature Human miRNAs &bull; 1,398,676 Uncapped Validated Target Pairs &bull; 32 TCGA Cancers &bull; DepMap CRISPR &amp; ChEMBL nM Pharmacology</text>
+
+  <!-- Pillar 1: RNA Thermodynamics & AGO2-RISC -->
+  <rect x="24" y="82" width="276" height="248" rx="12" fill="#ffffff" stroke="#dadce0"/>
+  <rect x="24" y="82" width="276" height="8" rx="4" fill="#00709b"/>
+  <text x="40" y="112" font-size="13.5" font-weight="700" fill="#00709b">1. RNA Folding &amp; AGO2-RISC Kinetics</text>
+  <text x="40" y="135" font-size="11.5" fill="#202124">&bull; ViennaRNA 2.7.2 Turner-2004 (37 °C)</text>
+  <text x="40" y="155" font-size="11.5" fill="#5f6368">  &#916;G_MFE (median -36.7 kcal/mol) &amp; &#916;G_ens</text>
+  <text x="40" y="177" font-size="11.5" fill="#202124">&bull; Human AGO2 MID 5'-nt Kd (mM)</text>
+  <text x="40" y="197" font-size="11.5" fill="#5f6368">  5'-U (0.12) &lt; 5'-A (0.26) &lt;&lt; C/G (2.4–3.3)</text>
+  <text x="40" y="219" font-size="11.5" fill="#202124">&bull; AGO2-RBNS Seed Kd (pM) &amp; Dwell &#964;</text>
+  <text x="40" y="239" font-size="11.5" fill="#5f6368">  k_on = 2.4&#215;10&#8311; M&#8315;&#185;s&#8315;&#185;, k_off, &#952;(t) occupancy</text>
+  <text x="40" y="261" font-size="11.5" fill="#202124">&bull; 3'-Uridylation / Trimming &amp; ZSWIM8 TDMD</text>
+  <text x="40" y="281" font-size="11.5" fill="#5f6368">  12 human breast/fibroblast cohorts + CLASH</text>
+  <rect x="40" y="294" width="244" height="24" rx="6" fill="#f0f7fa"/>
+  <text x="52" y="310" font-size="11" font-weight="600" fill="#00709b">Live 3Dmol.js: AGO2 4W5N &amp; 6MDZ</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="302" y1="206" x2="326" y2="206" stroke="#00709b" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Pillar 2: Multi-Lineage Half-Lives & Wet-Lab Benchmarks -->
+  <rect x="330" y="82" width="286" height="248" rx="12" fill="#ffffff" stroke="#dadce0"/>
+  <rect x="330" y="82" width="286" height="8" rx="4" fill="#137333"/>
+  <text x="346" y="112" font-size="13.5" font-weight="700" fill="#137333">2. Multi-Cohort Turnover &amp; Benchmarks</text>
+  <text x="346" y="135" font-size="11.5" fill="#202124">&bull; Mature miRNA Half-Lives (363 4sU/5-EU)</text>
+  <text x="346" y="155" font-size="11.5" fill="#5f6368">  GSE72655 + GSE129431 (G0, Div, ESC, CyrKO)</text>
+  <text x="346" y="177" font-size="11.5" fill="#202124">&bull; 9-Lineage Human mRNA t1/2 (19,005 genes)</text>
+  <text x="346" y="197" font-size="11.5" fill="#5f6368">  MCF-7 breast, HeLa, K562, HEK293, A549, ESC</text>
+  <text x="346" y="219" font-size="11.5" fill="#202124">&bull; Primary Human SILAC Protein t1/2 (7,112)</text>
+  <text x="346" y="239" font-size="11.5" fill="#5f6368">  Human B-cells, NK, Hepatocytes, Monocytes</text>
+  <text x="346" y="261" font-size="11.5" fill="#202124">&bull; Wet-Lab Transfection &amp; Ribo-seq &#916;TE</text>
+  <text x="346" y="281" font-size="11.5" fill="#5f6368">  GSE140217 (16 miRs) + GSE60426 RPF/RNA</text>
+  <rect x="346" y="294" width="254" height="24" rx="6" fill="#edf7f0"/>
+  <text x="358" y="310" font-size="11" font-weight="600" fill="#137333">Physical-Hour Units + ARE / PUM / m6A</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="618" y1="206" x2="642" y2="206" stroke="#00709b" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Pillar 3: Proteome Biochemistry, DepMap CRISPR & ChEMBL -->
+  <rect x="646" y="82" width="286" height="248" rx="12" fill="#ffffff" stroke="#dadce0"/>
+  <rect x="646" y="82" width="286" height="8" rx="4" fill="#b06000"/>
+  <text x="662" y="112" font-size="13.5" font-weight="700" fill="#b06000">3. Proteome, DepMap CRISPR &amp; ChEMBL</text>
+  <text x="662" y="135" font-size="11.5" fill="#202124">&bull; UniProt Physicochemistry &amp; Enzymology</text>
+  <text x="662" y="155" font-size="11.5" fill="#5f6368">  pI, q_7.4, GRAVY, Guruprasad II, PEST, EC, Km</text>
+  <text x="662" y="177" font-size="11.5" fill="#202124">&bull; 8,969 RCSB PDB + 20,278 AlphaFold v6 3D</text>
+  <text x="662" y="197" font-size="11.5" fill="#5f6368">  Per-residue pLDDT &amp; co-crystallized ligands</text>
+  <text x="662" y="219" font-size="11.5" fill="#202124">&bull; DepMap CRISPR Chronos Essentiality</text>
+  <text x="662" y="239" font-size="11.5" fill="#5f6368">  MDA-MB-231, MCF-7, Breast &amp; Pan-Cancer</text>
+  <text x="662" y="261" font-size="11.5" fill="#202124">&bull; Quantitative ChEMBL Pharmacology</text>
+  <text x="662" y="281" font-size="11.5" fill="#5f6368">  4,858 targets (3,230 &lt;100 nM; LE, LLE, NCTs)</text>
+  <rect x="662" y="294" width="254" height="24" rx="6" fill="#fef7e0"/>
+  <text x="674" y="310" font-size="11" font-weight="600" fill="#b06000">100% Uncapped 1.40M Gzipped Shards</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="934" y1="206" x2="958" y2="206" stroke="#c5221f" stroke-width="2.2" marker-end="url(#arrowRed)"/>
+
+  <!-- Pillar 4: Dynamic Package, Coupled RK4 Virtual Cell & REST API -->
+  <rect x="962" y="82" width="254" height="248" rx="12" fill="#ffffff" stroke="#dadce0"/>
+  <rect x="962" y="82" width="254" height="8" rx="4" fill="#c5221f"/>
+  <text x="978" y="112" font-size="13.5" font-weight="700" fill="#c5221f">4. Dynamic Package &amp; Virtual Cell</text>
+  <text x="978" y="135" font-size="11.5" fill="#202124">&bull; Coupled RK4 ODE Solver (0–96 h)</text>
+  <text x="978" y="155" font-size="11.5" fill="#5f6368">  24h qPCR vs 38h IFA vs 72h MTT lag</text>
+  <text x="978" y="177" font-size="11.5" fill="#202124">&bull; Client-Side Dynamic Lab Bench</text>
+  <text x="978" y="197" font-size="11.5" fill="#5f6368">  Upload RT-qPCR, small-RNA &amp; ORA</text>
+  <text x="978" y="219" font-size="11.5" fill="#202124">&bull; Installable Python CLI Package</text>
+  <text x="978" y="239" font-size="11.5" fill="#5f6368">  humanmirnome-query / simulate / profiler</text>
+  <text x="978" y="261" font-size="11.5" fill="#202124">&bull; CORS REST JSON API v3 &amp; .GMT</text>
+  <text x="978" y="281" font-size="11.5" fill="#5f6368">  32 TCGA Cancers + 48,051 ChIP Loops</text>
+  <rect x="978" y="294" width="222" height="24" rx="6" fill="#fce8e6"/>
+  <text x="990" y="310" font-size="11" font-weight="600" fill="#c5221f">Zero-Dep Python &ge;3.9 + Docker + CI</text>
+
+  <!-- Bottom Transparency & Reproducibility Strip -->
+  <rect x="24" y="346" width="1192" height="52" rx="10" fill="#ffffff" stroke="#dadce0"/>
+  <text x="42" y="368" font-size="12" font-weight="700" fill="#202124">Transparent Reproducibility &amp; Licensing:</text>
+  <text x="292" y="368" font-size="12" fill="#5f6368">SHA-256 Snapshot Manifest (`data/snapshot_manifest.json`) &bull; Column-Level `DATA_DICTIONARY.md` &bull; ArchWiki `USER_MANUAL.md` &amp; `manual.html` &bull; KaTeX Equations</text>
+  <text x="42" y="387" font-size="11.5" fill="#00709b">Code: MIT License &bull; Data: CC BY 4.0 (UniProtKB CC BY 4.0, ChEMBL CC BY-SA 3.0, OpenTargets, DepMap, RCSB PDB, AlphaFold v6, TCGA GDC, NCBI GEO) &bull; https://siddugayam.github.io/HumanMiRNomeAtlas/</text>
+</svg>

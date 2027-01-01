@@ -1,0 +1,11 @@
+gene	ddCt_24h	log2FC_mRNA_24h	protein_pct_38h	assay_note
+TGFBR1	0.88	-0.88	56.4	Direct hsa-miR-130a-3p target (canonical 3'-UTR MRE + sub-nM ALK5 kinase)
+TGFBR2	0.79	-0.79	61.2	Direct hsa-miR-130a-3p target (TGF-beta receptor II)
+SMAD4	0.84	-0.84	58.9	Direct Tier-1 reporter-validated hsa-miR-130a-3p target
+PTEN	0.74	-0.74	64.5	Direct Tier-1 reporter-validated hsa-miR-130a-3p target
+ESR1	0.92	-0.92	52.0	Direct Tier-1 reporter-validated hsa-miR-130a-3p target
+YAP1	0.68	-0.68	68.1	Direct Hippo co-activator target
+MET	0.71	-0.71	66.8	Direct receptor tyrosine kinase target
+PPARG	0.81	-0.81	59.7	Direct nuclear receptor target
+SMAD3	0.22	-0.22	78.4	Downstream R-SMAD signaling partner coupled via TGFBR1/2 kinase attenuation
+VIM	0.31	-0.31	74.2	Downstream mesenchymal intermediate filament readout

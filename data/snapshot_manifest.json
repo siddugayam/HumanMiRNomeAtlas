@@ -1,0 +1,97 @@
+{
+  "resource": "HumanMiRNomeAtlas",
+  "version": "3.0.0",
+  "tracked_files_count": 18,
+  "files": [
+    {
+      "path": "data/chromatin_bound_tf_mirna_feedback_loops.csv.gz",
+      "bytes": 580274,
+      "sha256": "6e7abe62c62dc36e72a68187d8a4c1fc995fe1ad4063af79a967eb1525a1c391"
+    },
+    {
+      "path": "data/human_mirna_mature_2789_complete_biochemical_atlas.csv",
+      "bytes": 1488922,
+      "sha256": "4e07a1f6f2c7bfa6d9daea7d2c2ce01fc7cb85aefd367f30ef636db7844981b8"
+    },
+    {
+      "path": "data/human_mirna_precursors_1861_thermodynamics_grch38.csv",
+      "bytes": 865569,
+      "sha256": "2816a2d9ac6ebb46c0a02023ce701363abde3ad4a4e7f7d44a6d78ace6920555"
+    },
+    {
+      "path": "data/human_targetome_biochemistry_halflives_depmap_chembl.csv.gz",
+      "bytes": 5909191,
+      "sha256": "8ed225019a921f2f3f3a3a11988a6f761b9543fa08949ce6989683a6be55a30c"
+    },
+    {
+      "path": "data/human_zswim8_tdmd_chimeric_triggers_sum159.csv",
+      "bytes": 300671,
+      "sha256": "a1a01a2dd4841ffea3e1d897afba9fbe9d383634c32486c01a5fb7d7a3d18e1a"
+    },
+    {
+      "path": "data/normal_20organs_mirna_baselines.csv",
+      "bytes": 670387,
+      "sha256": "e494524359ce4ae8ed4b2126026e41327cf4def5ee3880312dcf25ced228eb2a"
+    },
+    {
+      "path": "data/tcga_32cancers_mirna_multiomics_survival.csv.gz",
+      "bytes": 3016346,
+      "sha256": "1ea1fab4ce853d6da39e6275f5ac4b5c596c90169c5a7a22f2a61dc579c41f51"
+    },
+    {
+      "path": "data/validation_depmap_crispr_and_cancer_drug_biomarkers.csv",
+      "bytes": 149888,
+      "sha256": "81cfc4e37e870976021a0283e81e2a62e5435c154bd6e2d72ef8f18e3a22fb45"
+    },
+    {
+      "path": "data/validation_gse140217_hela_transfection_benchmarks.csv.gz",
+      "bytes": 1383260,
+      "sha256": "8dcf381e7975cc12e1d40cb96b55d464c98d155dca520a020784adb7855c6c05"
+    },
+    {
+      "path": "data/validation_gse60426_human_riboseq_te_benchmarks.csv",
+      "bytes": 2143619,
+      "sha256": "dc5d93ca6f3ad7547469588774a6b778313f1ef219147bdda83f4c946b84ed55"
+    },
+    {
+      "path": "docs/data/manifest.json",
+      "bytes": 3344,
+      "sha256": "e377a44139d3977f67401918862b587f99a8ffbe097c95286b73e40be5055414"
+    },
+    {
+      "path": "docs/data/index_mirnas.json",
+      "bytes": 4940331,
+      "sha256": "9dc9d9164b7f4869f673f5a014316bc2924009e4044f4f9e29657d29933a31ce"
+    },
+    {
+      "path": "docs/data/genes_biochem.json",
+      "bytes": 13128617,
+      "sha256": "42a56b3d5302d8cbcf24dcedfe1c98a1ba283d338a1390dfc7390eaa86f29e58"
+    },
+    {
+      "path": "docs/api/v3/index.json",
+      "bytes": 991,
+      "sha256": "73af2f8d2e1466ddc1796830caaa7220e4e52408e8f5dc042d16e287445258e1"
+    },
+    {
+      "path": "docs/api/v3/transfection_and_riboseq_benchmarks.json",
+      "bytes": 16571,
+      "sha256": "a71bca87fe72d74e529d262a6869267abc399b0e03a16953eba4f2435c72cd15"
+    },
+    {
+      "path": "docs/api/v3/depmap_and_pharmacogenomics.json",
+      "bytes": 133198,
+      "sha256": "a36f537d8108de64c2a2262bafb1cdaf3656fc1e38183a016daec95215489a73"
+    },
+    {
+      "path": "docs/api/v3/tdmd_and_halflives.json",
+      "bytes": 89141,
+      "sha256": "e6e1a86843be0c1f59b91e112eee1ba60b5efe313a41c117000d62bcf9ef4264"
+    },
+    {
+      "path": "docs/api/v3/HumanMiRNomeAtlas_gene_sets.gmt",
+      "bytes": 93300,
+      "sha256": "7814f21e8e54f9822142bbc0b94deef3046d0ead67a95dd4b7f7ffb50a97c39c"
+    }
+  ]
+}

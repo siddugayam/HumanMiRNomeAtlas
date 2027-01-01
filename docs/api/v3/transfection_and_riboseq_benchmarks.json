@@ -1,0 +1,581 @@
+{
+  "version": "3.0.0",
+  "gse140217_hela_transfection_by_site_class": [
+    {
+      "mature_mirna_id": "hsa-let-7a-5p",
+      "site_class": "7mer-A1",
+      "n_targets": 217,
+      "median_empirical_log2fc": -0.112,
+      "median_empirical_pct": 92.53,
+      "median_vc24h_pct": 63.9
+    },
+    {
+      "mature_mirna_id": "hsa-let-7a-5p",
+      "site_class": "7mer-m8",
+      "n_targets": 224,
+      "median_empirical_log2fc": -0.2405,
+      "median_empirical_pct": 84.645,
+      "median_vc24h_pct": 56.5
+    },
+    {
+      "mature_mirna_id": "hsa-let-7a-5p",
+      "site_class": "8mer",
+      "n_targets": 121,
+      "median_empirical_log2fc": -0.2125,
+      "median_empirical_pct": 86.3,
+      "median_vc24h_pct": 50.1
+    },
+    {
+      "mature_mirna_id": "hsa-let-7a-5p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 3090,
+      "median_empirical_log2fc": -0.0121,
+      "median_empirical_pct": 99.16499999999999,
+      "median_vc24h_pct": 76.8
+    },
+    {
+      "mature_mirna_id": "hsa-miR-124-3p",
+      "site_class": "7mer-A1",
+      "n_targets": 241,
+      "median_empirical_log2fc": 0.0195,
+      "median_empirical_pct": 101.36,
+      "median_vc24h_pct": 61.2
+    },
+    {
+      "mature_mirna_id": "hsa-miR-124-3p",
+      "site_class": "7mer-m8",
+      "n_targets": 373,
+      "median_empirical_log2fc": -0.3779,
+      "median_empirical_pct": 76.96,
+      "median_vc24h_pct": 53.1
+    },
+    {
+      "mature_mirna_id": "hsa-miR-124-3p",
+      "site_class": "8mer",
+      "n_targets": 132,
+      "median_empirical_log2fc": -0.6273,
+      "median_empirical_pct": 64.745,
+      "median_vc24h_pct": 48.55
+    },
+    {
+      "mature_mirna_id": "hsa-miR-124-3p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 1676,
+      "median_empirical_log2fc": 0.0192,
+      "median_empirical_pct": 101.34,
+      "median_vc24h_pct": 76.7
+    },
+    {
+      "mature_mirna_id": "hsa-miR-137-3p",
+      "site_class": "7mer-A1",
+      "n_targets": 11,
+      "median_empirical_log2fc": -0.4213,
+      "median_empirical_pct": 74.68,
+      "median_vc24h_pct": 72.2
+    },
+    {
+      "mature_mirna_id": "hsa-miR-137-3p",
+      "site_class": "7mer-m8",
+      "n_targets": 17,
+      "median_empirical_log2fc": -0.4111,
+      "median_empirical_pct": 75.2,
+      "median_vc24h_pct": 58.9
+    },
+    {
+      "mature_mirna_id": "hsa-miR-137-3p",
+      "site_class": "8mer",
+      "n_targets": 13,
+      "median_empirical_log2fc": -0.6564,
+      "median_empirical_pct": 63.45,
+      "median_vc24h_pct": 49.3
+    },
+    {
+      "mature_mirna_id": "hsa-miR-137-3p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 53,
+      "median_empirical_log2fc": 0.0,
+      "median_empirical_pct": 100.0,
+      "median_vc24h_pct": 86.2
+    },
+    {
+      "mature_mirna_id": "hsa-miR-139-5p",
+      "site_class": "7mer-A1",
+      "n_targets": 210,
+      "median_empirical_log2fc": -0.024300000000000002,
+      "median_empirical_pct": 98.33,
+      "median_vc24h_pct": 68.9
+    },
+    {
+      "mature_mirna_id": "hsa-miR-139-5p",
+      "site_class": "7mer-m8",
+      "n_targets": 210,
+      "median_empirical_log2fc": -0.07535,
+      "median_empirical_pct": 94.91,
+      "median_vc24h_pct": 59.1
+    },
+    {
+      "mature_mirna_id": "hsa-miR-139-5p",
+      "site_class": "8mer",
+      "n_targets": 102,
+      "median_empirical_log2fc": -0.09434999999999999,
+      "median_empirical_pct": 93.67,
+      "median_vc24h_pct": 51.7
+    },
+    {
+      "mature_mirna_id": "hsa-miR-139-5p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 2086,
+      "median_empirical_log2fc": -0.02975,
+      "median_empirical_pct": 97.96,
+      "median_vc24h_pct": 82.7
+    },
+    {
+      "mature_mirna_id": "hsa-miR-143-3p",
+      "site_class": "7mer-A1",
+      "n_targets": 106,
+      "median_empirical_log2fc": -0.063,
+      "median_empirical_pct": 95.725,
+      "median_vc24h_pct": 66.1
+    },
+    {
+      "mature_mirna_id": "hsa-miR-143-3p",
+      "site_class": "7mer-m8",
+      "n_targets": 94,
+      "median_empirical_log2fc": -0.07919999999999999,
+      "median_empirical_pct": 94.66,
+      "median_vc24h_pct": 56.349999999999994
+    },
+    {
+      "mature_mirna_id": "hsa-miR-143-3p",
+      "site_class": "8mer",
+      "n_targets": 63,
+      "median_empirical_log2fc": -0.2274,
+      "median_empirical_pct": 85.42,
+      "median_vc24h_pct": 50.7
+    },
+    {
+      "mature_mirna_id": "hsa-miR-143-3p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 606,
+      "median_empirical_log2fc": -0.0056500000000000005,
+      "median_empirical_pct": 99.61,
+      "median_vc24h_pct": 81.25
+    },
+    {
+      "mature_mirna_id": "hsa-miR-144-3p",
+      "site_class": "7mer-A1",
+      "n_targets": 10,
+      "median_empirical_log2fc": 0.0,
+      "median_empirical_pct": 100.0,
+      "median_vc24h_pct": 67.15
+    },
+    {
+      "mature_mirna_id": "hsa-miR-144-3p",
+      "site_class": "7mer-m8",
+      "n_targets": 23,
+      "median_empirical_log2fc": -0.0136,
+      "median_empirical_pct": 99.06,
+      "median_vc24h_pct": 61.0
+    },
+    {
+      "mature_mirna_id": "hsa-miR-144-3p",
+      "site_class": "8mer",
+      "n_targets": 5,
+      "median_empirical_log2fc": 0.0039,
+      "median_empirical_pct": 100.27,
+      "median_vc24h_pct": 52.5
+    },
+    {
+      "mature_mirna_id": "hsa-miR-144-3p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 64,
+      "median_empirical_log2fc": -0.06275,
+      "median_empirical_pct": 95.745,
+      "median_vc24h_pct": 82.4
+    },
+    {
+      "mature_mirna_id": "hsa-miR-155-5p",
+      "site_class": "7mer-A1",
+      "n_targets": 142,
+      "median_empirical_log2fc": -0.3524,
+      "median_empirical_pct": 78.33000000000001,
+      "median_vc24h_pct": 73.8
+    },
+    {
+      "mature_mirna_id": "hsa-miR-155-5p",
+      "site_class": "7mer-m8",
+      "n_targets": 140,
+      "median_empirical_log2fc": -0.28900000000000003,
+      "median_empirical_pct": 81.845,
+      "median_vc24h_pct": 65.45
+    },
+    {
+      "mature_mirna_id": "hsa-miR-155-5p",
+      "site_class": "8mer",
+      "n_targets": 134,
+      "median_empirical_log2fc": -0.44165,
+      "median_empirical_pct": 73.63,
+      "median_vc24h_pct": 54.2
+    },
+    {
+      "mature_mirna_id": "hsa-miR-155-5p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 1138,
+      "median_empirical_log2fc": 0.030100000000000002,
+      "median_empirical_pct": 102.11,
+      "median_vc24h_pct": 86.4
+    },
+    {
+      "mature_mirna_id": "hsa-miR-182-5p",
+      "site_class": "7mer-A1",
+      "n_targets": 249,
+      "median_empirical_log2fc": 0.0,
+      "median_empirical_pct": 100.0,
+      "median_vc24h_pct": 66.1
+    },
+    {
+      "mature_mirna_id": "hsa-miR-182-5p",
+      "site_class": "7mer-m8",
+      "n_targets": 228,
+      "median_empirical_log2fc": 0.00745,
+      "median_empirical_pct": 100.52000000000001,
+      "median_vc24h_pct": 58.05
+    },
+    {
+      "mature_mirna_id": "hsa-miR-182-5p",
+      "site_class": "8mer",
+      "n_targets": 192,
+      "median_empirical_log2fc": -0.045149999999999996,
+      "median_empirical_pct": 96.92,
+      "median_vc24h_pct": 51.3
+    },
+    {
+      "mature_mirna_id": "hsa-miR-182-5p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 2099,
+      "median_empirical_log2fc": 0.0886,
+      "median_empirical_pct": 106.33,
+      "median_vc24h_pct": 81.6
+    },
+    {
+      "mature_mirna_id": "hsa-miR-199a-5p",
+      "site_class": "7mer-A1",
+      "n_targets": 30,
+      "median_empirical_log2fc": -0.08515,
+      "median_empirical_pct": 94.27,
+      "median_vc24h_pct": 62.45
+    },
+    {
+      "mature_mirna_id": "hsa-miR-199a-5p",
+      "site_class": "7mer-m8",
+      "n_targets": 65,
+      "median_empirical_log2fc": -0.141,
+      "median_empirical_pct": 90.69,
+      "median_vc24h_pct": 55.0
+    },
+    {
+      "mature_mirna_id": "hsa-miR-199a-5p",
+      "site_class": "8mer",
+      "n_targets": 28,
+      "median_empirical_log2fc": -0.2999,
+      "median_empirical_pct": 81.285,
+      "median_vc24h_pct": 49.55
+    },
+    {
+      "mature_mirna_id": "hsa-miR-199a-5p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 208,
+      "median_empirical_log2fc": 0.0159,
+      "median_empirical_pct": 101.11,
+      "median_vc24h_pct": 76.5
+    },
+    {
+      "mature_mirna_id": "hsa-miR-204-5p",
+      "site_class": "7mer-A1",
+      "n_targets": 52,
+      "median_empirical_log2fc": -0.048850000000000005,
+      "median_empirical_pct": 96.67,
+      "median_vc24h_pct": 66.0
+    },
+    {
+      "mature_mirna_id": "hsa-miR-204-5p",
+      "site_class": "7mer-m8",
+      "n_targets": 84,
+      "median_empirical_log2fc": -0.15615,
+      "median_empirical_pct": 89.745,
+      "median_vc24h_pct": 58.0
+    },
+    {
+      "mature_mirna_id": "hsa-miR-204-5p",
+      "site_class": "8mer",
+      "n_targets": 81,
+      "median_empirical_log2fc": -0.2541,
+      "median_empirical_pct": 83.85,
+      "median_vc24h_pct": 50.5
+    },
+    {
+      "mature_mirna_id": "hsa-miR-204-5p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 286,
+      "median_empirical_log2fc": 0.0,
+      "median_empirical_pct": 100.0,
+      "median_vc24h_pct": 81.3
+    },
+    {
+      "mature_mirna_id": "hsa-miR-205-5p",
+      "site_class": "7mer-A1",
+      "n_targets": 112,
+      "median_empirical_log2fc": -0.05305,
+      "median_empirical_pct": 96.39,
+      "median_vc24h_pct": 69.75
+    },
+    {
+      "mature_mirna_id": "hsa-miR-205-5p",
+      "site_class": "7mer-m8",
+      "n_targets": 107,
+      "median_empirical_log2fc": -0.0169,
+      "median_empirical_pct": 98.84,
+      "median_vc24h_pct": 61.1
+    },
+    {
+      "mature_mirna_id": "hsa-miR-205-5p",
+      "site_class": "8mer",
+      "n_targets": 71,
+      "median_empirical_log2fc": -0.2604,
+      "median_empirical_pct": 83.49,
+      "median_vc24h_pct": 52.5
+    },
+    {
+      "mature_mirna_id": "hsa-miR-205-5p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 990,
+      "median_empirical_log2fc": -0.02475,
+      "median_empirical_pct": 98.30000000000001,
+      "median_vc24h_pct": 83.1
+    },
+    {
+      "mature_mirna_id": "hsa-miR-216b-5p",
+      "site_class": "7mer-A1",
+      "n_targets": 5,
+      "median_empirical_log2fc": -0.0356,
+      "median_empirical_pct": 97.56,
+      "median_vc24h_pct": 66.9
+    },
+    {
+      "mature_mirna_id": "hsa-miR-216b-5p",
+      "site_class": "7mer-m8",
+      "n_targets": 25,
+      "median_empirical_log2fc": -0.1651,
+      "median_empirical_pct": 89.19,
+      "median_vc24h_pct": 61.1
+    },
+    {
+      "mature_mirna_id": "hsa-miR-216b-5p",
+      "site_class": "8mer",
+      "n_targets": 10,
+      "median_empirical_log2fc": -0.35960000000000003,
+      "median_empirical_pct": 77.935,
+      "median_vc24h_pct": 49.15
+    },
+    {
+      "mature_mirna_id": "hsa-miR-216b-5p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 37,
+      "median_empirical_log2fc": -0.0835,
+      "median_empirical_pct": 94.38,
+      "median_vc24h_pct": 86.0
+    },
+    {
+      "mature_mirna_id": "hsa-miR-223-3p",
+      "site_class": "7mer-A1",
+      "n_targets": 38,
+      "median_empirical_log2fc": -0.35724999999999996,
+      "median_empirical_pct": 78.065,
+      "median_vc24h_pct": 67.95
+    },
+    {
+      "mature_mirna_id": "hsa-miR-223-3p",
+      "site_class": "7mer-m8",
+      "n_targets": 40,
+      "median_empirical_log2fc": -0.28990000000000005,
+      "median_empirical_pct": 81.795,
+      "median_vc24h_pct": 59.1
+    },
+    {
+      "mature_mirna_id": "hsa-miR-223-3p",
+      "site_class": "8mer",
+      "n_targets": 22,
+      "median_empirical_log2fc": -0.5172,
+      "median_empirical_pct": 69.88,
+      "median_vc24h_pct": 52.099999999999994
+    },
+    {
+      "mature_mirna_id": "hsa-miR-223-3p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 241,
+      "median_empirical_log2fc": -0.0007,
+      "median_empirical_pct": 99.95,
+      "median_vc24h_pct": 82.7
+    },
+    {
+      "mature_mirna_id": "hsa-miR-7-5p",
+      "site_class": "7mer-A1",
+      "n_targets": 325,
+      "median_empirical_log2fc": 0.0,
+      "median_empirical_pct": 100.0,
+      "median_vc24h_pct": 61.8
+    },
+    {
+      "mature_mirna_id": "hsa-miR-7-5p",
+      "site_class": "7mer-m8",
+      "n_targets": 285,
+      "median_empirical_log2fc": -0.2803,
+      "median_empirical_pct": 82.34,
+      "median_vc24h_pct": 54.0
+    },
+    {
+      "mature_mirna_id": "hsa-miR-7-5p",
+      "site_class": "8mer",
+      "n_targets": 122,
+      "median_empirical_log2fc": -0.3077,
+      "median_empirical_pct": 80.78999999999999,
+      "median_vc24h_pct": 48.95
+    },
+    {
+      "mature_mirna_id": "hsa-miR-7-5p",
+      "site_class": "Validated_CLIP",
+      "n_targets": 1913,
+      "median_empirical_log2fc": 0.0546,
+      "median_empirical_pct": 103.86,
+      "median_vc24h_pct": 77.2
+    }
+  ],
+  "gse60426_human_riboseq_by_site_group": [
+    {
+      "mature_mirna_id": "hsa-miR-1-2-3p",
+      "cell_line": "HEK293T",
+      "author_site_group": "",
+      "n_genes": 4678,
+      "median_log2fc_rna": 0.013,
+      "median_log2fc_rpf": 0.0052,
+      "median_delta_log2_te": -0.00885
+    },
+    {
+      "mature_mirna_id": "hsa-miR-1-2-3p",
+      "cell_line": "HEK293T",
+      "author_site_group": "No-site control",
+      "n_genes": 1359,
+      "median_log2fc_rna": 0.0391,
+      "median_log2fc_rpf": 0.0293,
+      "median_delta_log2_te": -0.0059
+    },
+    {
+      "mature_mirna_id": "hsa-miR-1-2-3p",
+      "cell_line": "HEK293T",
+      "author_site_group": "Site-containing gene",
+      "n_genes": 1463,
+      "median_log2fc_rna": -0.0499,
+      "median_log2fc_rpf": -0.0647,
+      "median_delta_log2_te": -0.0155
+    },
+    {
+      "mature_mirna_id": "hsa-miR-1-2-3p",
+      "cell_line": "HeLa",
+      "author_site_group": "",
+      "n_genes": 4334,
+      "median_log2fc_rna": -0.02735,
+      "median_log2fc_rpf": -0.0621,
+      "median_delta_log2_te": -0.048799999999999996
+    },
+    {
+      "mature_mirna_id": "hsa-miR-1-2-3p",
+      "cell_line": "HeLa",
+      "author_site_group": "No-site control",
+      "n_genes": 1260,
+      "median_log2fc_rna": 0.0983,
+      "median_log2fc_rpf": 0.0401,
+      "median_delta_log2_te": -0.0633
+    },
+    {
+      "mature_mirna_id": "hsa-miR-1-2-3p",
+      "cell_line": "HeLa",
+      "author_site_group": "Proteomics-supported site-containing gene",
+      "n_genes": 90,
+      "median_log2fc_rna": -0.89075,
+      "median_log2fc_rpf": -1.1697000000000002,
+      "median_delta_log2_te": -0.16525
+    },
+    {
+      "mature_mirna_id": "hsa-miR-1-2-3p",
+      "cell_line": "HeLa",
+      "author_site_group": "Site-containing gene",
+      "n_genes": 1258,
+      "median_log2fc_rna": -0.20829999999999999,
+      "median_log2fc_rpf": -0.32899999999999996,
+      "median_delta_log2_te": -0.11925
+    },
+    {
+      "mature_mirna_id": "hsa-miR-1-2-3p",
+      "cell_line": "U2OS",
+      "author_site_group": "",
+      "n_genes": 4124,
+      "median_log2fc_rna": -0.05205,
+      "median_log2fc_rpf": -0.03495,
+      "median_delta_log2_te": 0.025
+    },
+    {
+      "mature_mirna_id": "hsa-miR-1-2-3p",
+      "cell_line": "U2OS",
+      "author_site_group": "No-site control",
+      "n_genes": 1202,
+      "median_log2fc_rna": 0.016,
+      "median_log2fc_rpf": 0.0288,
+      "median_delta_log2_te": 0.022350000000000002
+    },
+    {
+      "mature_mirna_id": "hsa-miR-1-2-3p",
+      "cell_line": "U2OS",
+      "author_site_group": "Site-containing gene",
+      "n_genes": 1316,
+      "median_log2fc_rna": -0.2002,
+      "median_log2fc_rpf": -0.3076,
+      "median_delta_log2_te": -0.0829
+    },
+    {
+      "mature_mirna_id": "hsa-miR-155-5p",
+      "cell_line": "HeLa",
+      "author_site_group": "",
+      "n_genes": 4790,
+      "median_log2fc_rna": 0.00185,
+      "median_log2fc_rpf": -0.0010999999999999998,
+      "median_delta_log2_te": 0.00655
+    },
+    {
+      "mature_mirna_id": "hsa-miR-155-5p",
+      "cell_line": "HeLa",
+      "author_site_group": "No-site control",
+      "n_genes": 1064,
+      "median_log2fc_rna": 0.0707,
+      "median_log2fc_rpf": 0.0428,
+      "median_delta_log2_te": -0.030850000000000002
+    },
+    {
+      "mature_mirna_id": "hsa-miR-155-5p",
+      "cell_line": "HeLa",
+      "author_site_group": "Proteomics-supported site-containing gene",
+      "n_genes": 106,
+      "median_log2fc_rna": -0.5200499999999999,
+      "median_log2fc_rpf": -0.587,
+      "median_delta_log2_te": -0.13490000000000002
+    },
+    {
+      "mature_mirna_id": "hsa-miR-155-5p",
+      "cell_line": "HeLa",
+      "author_site_group": "Site-containing gene",
+      "n_genes": 982,
+      "median_log2fc_rna": -0.1626,
+      "median_log2fc_rpf": -0.2824,
+      "median_delta_log2_te": -0.1149
+    }
+  ]
+}

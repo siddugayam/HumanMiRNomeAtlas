@@ -1,0 +1,28 @@
+{
+  "title": "HumanMiRNomeAtlas (v3.0.0): Pan-Human miRNome Biochemical, Thermodynamic, Multi-Cohort Half-Life, ZSWIM8 TDMD, 3D Structural, DepMap CRISPR & Coupled RK4 Virtual Cell Package",
+  "upload_type": "dataset",
+  "version": "3.0.0",
+  "publication_date": "2026-12-31",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Gayam, Prasanna Kumar Reddy",
+      "orcid": "0000-0001-5032-364X"
+    }
+  ],
+  "keywords": [
+    "human miRNome",
+    "microRNA kinetics",
+    "AGO2-RISC dissociation constant",
+    "ViennaRNA thermodynamics",
+    "ZSWIM8 TDMD",
+    "metabolic labeling mRNA half-life",
+    "SILAC protein half-life",
+    "DepMap CRISPR Chronos",
+    "ChEMBL pharmacology",
+    "3Dmol.js structural biology",
+    "coupled ODE virtual cell"
+  ],
+  "description": "Transparent, SHA-256-verified multi-omics, biochemical, structural, and kinetic software package and web server covering all 1,861 human precursor MIR genes, 2,789 mature hsa-miR strands, 1,398,676 validated miRNA-target interactions, 9-lineage human mRNA and 4-lineage primary human dynamic-SILAC protein half-lives, 12-cohort human ZSWIM8 TDMD profiles, empirical HeLa/HEK293T/U2OS transfection RNA-seq & Ribo-seq benchmarks (GSE140217, GSE60426), DepMap CRISPR Chronos essentiality, quantitative ChEMBL nM pharmacology, 32 TCGA cancer types, and a coupled 4th-order Runge-Kutta (RK4) Virtual Cell simulator."
+}

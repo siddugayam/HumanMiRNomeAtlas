@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "HumanMiRNomeAtlas: Pan-Human miRNome Biochemical, Thermodynamic, Multi-Cohort Half-Life, ZSWIM8 TDMD, 3D Structural, DepMap CRISPR & Coupled RK4 Virtual Cell Package"
+message: "If you use HumanMiRNomeAtlas in your research, please cite it using the metadata below."
+type: dataset
+version: "3.0.0"
+date-released: "2026-12-31"
+url: "https://siddugayam.github.io/HumanMiRNomeAtlas/"
+repository-code: "https://github.com/siddugayam/HumanMiRNomeAtlas"
+license: CC-BY-4.0
+authors:
+  - family-names: "Gayam"
+    given-names: "Prasanna Kumar Reddy"
+    orcid: "https://orcid.org/0000-0001-5032-364X"
+keywords:
+  - "human miRNome"
+  - "AGO2-RISC kinetics"
+  - "RNA thermodynamics"
+  - "ZSWIM8 TDMD"
+  - "mRNA half-life"
+  - "SILAC protein turnover"
+  - "DepMap CRISPR Chronos"
+  - "ChEMBL pharmacology"
+  - "coupled ODE virtual cell"

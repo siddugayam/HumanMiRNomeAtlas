@@ -1,0 +1,28 @@
+{
+  "resource": "HumanMiRNomeAtlas",
+  "version": "3.0.0",
+  "license_code": "MIT",
+  "license_data": "CC-BY-4.0",
+  "assemblies_supported": [
+    "GRCh38.p14"
+  ],
+  "counts": {
+    "precursor_mirnas": 1861,
+    "mature_mirnas": 2789,
+    "validated_mirna_target_pairs": 1398676,
+    "target_genes_biochem": 18507,
+    "depmap_crispr_targets": 18432,
+    "chembl_nm_targets": 4858
+  },
+  "endpoints": {
+    "manifest": "api/v3/index.json",
+    "mirna_index": "data/index_mirnas.json",
+    "targetome_biochemistry": "data/genes_biochem.json",
+    "dossier_shard_template": "data/shards/shard_{00..63}.json",
+    "uncapped_targetome_shard_template": "data/full_targets/full_{00..63}.json.gz",
+    "transfection_and_riboseq_benchmarks": "api/v3/transfection_and_riboseq_benchmarks.json",
+    "depmap_and_pharmacogenomics": "api/v3/depmap_and_pharmacogenomics.json",
+    "tdmd_and_halflives": "api/v3/tdmd_and_halflives.json",
+    "gene_sets_gmt": "api/v3/HumanMiRNomeAtlas_gene_sets.gmt"
+  }
+}

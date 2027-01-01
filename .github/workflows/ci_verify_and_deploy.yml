@@ -1,0 +1,42 @@
+name: Verify HumanMiRNomeAtlas Reproducibility, Package CLI & Integrity
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-reproducibility:
+    name: Clean-Room SHA-256, Dynamic Package CLI & Web API Verification (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }} (zero third-party packages)
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Rebuild REST JSON API v3, Web Workbench & ArchWiki User Manual from frozen snapshots
+        run: |
+          python3 scripts/build_web_explorer.py
+          python3 scripts/build_user_manual.py
+
+      - name: Verify CLI query, RK4 ODE Virtual Cell simulator & dynamic experimental profiler
+        run: |
+          python3 scripts/query_mirna.py hsa-miR-130a-3p --target TGFBR1
+          python3 scripts/simulate_virtual_cell.py --mirna hsa-miR-130a-3p --target TGFBR1 --context breast --mode mimic2p5
+          python3 scripts/standalone_profiler.py --qpcr docs/examples/sample_mdamb231_qpcr_ifa.tsv --mirna hsa-miR-130a-3p
+          python3 scripts/standalone_profiler.py --ora docs/examples/sample_target_genes.txt
+
+      - name: Run automated schema, SHA-256 checksum, path-hygiene & kinetic ODE unit tests
+        run: python3 -m unittest discover -s tests -v

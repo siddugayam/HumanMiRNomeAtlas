@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "humanmirnomeatlas"
+version = "3.0.0"
+description = "Pan-Human miRNome Biochemical Atlas, 3D AGO2-RISC/Proteome Explorer, Multi-Cohort Half-Life & ZSWIM8 TDMD Toolkit, and Coupled RK4 Virtual Cell"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Gayam Prasanna Kumar Reddy" },
+]
+dependencies = []
+
+[project.optional-dependencies]
+analysis = [
+  "duckdb>=1.0.0",
+  "pandas>=2.0.0",
+  "numpy>=1.24.0",
+  "scipy>=1.11.0",
+  "pyarrow>=15.0.0",
+  "requests>=2.31.0",
+]
+biophysics = [
+  "viennarna>=2.6.0",
+  "biopython>=1.81",
+]
+
+[project.scripts]
+humanmirnome-query = "humanmirnomeatlas.cli_query:main"
+humanmirnome-simulate = "humanmirnomeatlas.virtual_cell:main"
+humanmirnome-profiler = "humanmirnomeatlas.profiler:main"
+
+[tool.setuptools.packages.find]
+include = ["humanmirnomeatlas*"]

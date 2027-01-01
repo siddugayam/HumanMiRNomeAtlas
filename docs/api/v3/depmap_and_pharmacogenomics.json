@@ -1,0 +1,4008 @@
+{
+  "version": "3.0.0",
+  "targets_with_depmap_chronos_n": 18432,
+  "targets_with_mdamb231_chronos_n": 17840,
+  "common_essential_genes_n": 1822,
+  "cancer_drug_biomarker_associations": [
+    {
+      "ensembl_gene_id": "ENSG00000142208",
+      "symbol": "AKT1",
+      "biomarker_name": "AKT1 (Q79K,E17K)",
+      "drug_name": "Braf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (T315I)",
+      "drug_name": "Axitinib",
+      "drug_chembl_id": "CHEMBL1289926",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (T315A,F317L,F317V,F317I,F317C,F317I,Y253H,E255K,E255V,F359V,F359C,F359I)",
+      "drug_name": "Bosutinib",
+      "drug_chembl_id": "CHEMBL288441",
+      "response_class": "Drug-Response",
+      "cancer_type": "Chronic myeloid leukemia",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000078061",
+      "symbol": "ARAF",
+      "biomarker_name": "ARAF oncogenic mutation",
+      "drug_name": "Braf Inhibitor + Egfr Mab Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (V299L)",
+      "drug_name": "Cabozantinib",
+      "drug_chembl_id": "CHEMBL2105717",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (V299L)",
+      "drug_name": "Crizotinib",
+      "drug_chembl_id": "CHEMBL601719",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (F359V,F359C,F359I,Y253H,E255K,E255V)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Chronic myeloid leukemia",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000078061",
+      "symbol": "ARAF",
+      "biomarker_name": "ARAF oncogenic mutation",
+      "drug_name": "Braf Inhibitor + Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (V299L)",
+      "drug_name": "Foretinib\u00a0",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000166710",
+      "symbol": "B2M",
+      "biomarker_name": "B2M oncogenic mutation",
+      "drug_name": "Pd1 Ab Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (T315A,F317L,F317V,F317I,F317C,V299L)",
+      "drug_name": "Nilotinib",
+      "drug_chembl_id": "CHEMBL255863",
+      "response_class": "Drug-Response",
+      "cancer_type": "Chronic myeloid leukemia",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (T315I)",
+      "drug_name": "Ponatinib",
+      "drug_chembl_id": "CHEMBL1171837",
+      "response_class": "Drug-Response",
+      "cancer_type": "Chronic myeloid leukemia",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (T315I)",
+      "drug_name": "Ponatinib",
+      "drug_chembl_id": "CHEMBL1171837",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute lymphoblastic leukemia",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (T315I)",
+      "drug_name": "Ponatinib",
+      "drug_chembl_id": "CHEMBL1171837",
+      "response_class": "Drug-Response",
+      "cancer_type": "Chronic myeloid leukemia",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (V299L)",
+      "drug_name": "Vandetanib",
+      "drug_chembl_id": "CHEMBL24828",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000142208",
+      "symbol": "AKT1",
+      "biomarker_name": "AKT1 (E17K)",
+      "drug_name": "Akt Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000142208",
+      "symbol": "AKT1",
+      "biomarker_name": "AKT1 (E17K)",
+      "drug_name": "Allosteric Akt Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E,G469A)",
+      "drug_name": "Egfr Tk Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000142208",
+      "symbol": "AKT1",
+      "biomarker_name": "AKT1 (E17K)",
+      "drug_name": "Non-allosteric Akt Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000142208",
+      "symbol": "AKT1",
+      "biomarker_name": "AKT1 (E17K)",
+      "drug_name": "Pi3k Pathway Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Head and neck squamous cell carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000142208",
+      "symbol": "AKT1",
+      "biomarker_name": "AKT1 (H238Y)",
+      "drug_name": "Everolimus",
+      "drug_chembl_id": "CHEMBL1908360",
+      "response_class": "Drug-Response",
+      "cancer_type": "Fibrous histiocytoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000142208",
+      "symbol": "AKT1",
+      "biomarker_name": "AKT1 (E17K)",
+      "drug_name": "Tensirolimus",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Endometrial carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK (F1174L)",
+      "drug_name": "Novel Alk Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK (E1408V)",
+      "drug_name": "Brigatinib",
+      "drug_chembl_id": "CHEMBL3545311",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK (L1196M)",
+      "drug_name": "Brigatinib",
+      "drug_chembl_id": "CHEMBL3545311",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK inframe insertion (1151T)",
+      "drug_name": "Ceritinib",
+      "drug_chembl_id": "CHEMBL2403108",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000168036",
+      "symbol": "CTNNB1",
+      "biomarker_name": "CTNNB1 oncogenic mutation",
+      "drug_name": "Tankyrase Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK (L1196M,S1206Y,G1269A,I1171T)",
+      "drug_name": "Ceritinib",
+      "drug_chembl_id": "CHEMBL2403108",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR inframe deletion (30-336)",
+      "drug_name": "Egfr Inhibitor 1st Gens",
+      "drug_chembl_id": "",
+      "response_class": "Resistant",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 20 insertions",
+      "drug_name": "Egfr Inhibitor 1st Gens",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (D761Y)",
+      "drug_name": "Egfr Inhibitor 1st Gens",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (T790M)",
+      "drug_name": "Egfr Inhibitor 1st Gens",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR inframe deletion (30-336)",
+      "drug_name": "Egfr Inhibitor 2nd Gens",
+      "drug_chembl_id": "",
+      "response_class": "Resistant",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK (F856S,A348D)",
+      "drug_name": "Crizotinib",
+      "drug_chembl_id": "CHEMBL601719",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK (L1198F)",
+      "drug_name": "Crizotinib",
+      "drug_chembl_id": "CHEMBL601719",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK (R1275Q,G1128A,I1171N,R1192P,F1245C)",
+      "drug_name": "Crizotinib",
+      "drug_chembl_id": "CHEMBL601719",
+      "response_class": "Drug-Response",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK (C1156Y)",
+      "drug_name": "Lorlatinib",
+      "drug_chembl_id": "CHEMBL3286830",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000134982",
+      "symbol": "APC",
+      "biomarker_name": "APC oncogenic mutation",
+      "drug_name": "Tankyrase Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (T790M)",
+      "drug_name": "Egfr Inhibitor 2nd Gens",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR inframe deletion (30-336)",
+      "drug_name": "Egfr Inhibitor 3rd Gens",
+      "drug_chembl_id": "",
+      "response_class": "Resistant",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000109670",
+      "symbol": "FBXW7",
+      "biomarker_name": "FBXW7 oncogenic mutation",
+      "drug_name": "Tubulin Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000078061",
+      "symbol": "ARAF",
+      "biomarker_name": "ARAF (S214C)",
+      "drug_name": "Sorafenib",
+      "drug_chembl_id": "CHEMBL1336",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000117713",
+      "symbol": "ARID1A",
+      "biomarker_name": "ARID1A oncogenic mutation",
+      "drug_name": "Atr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000117713",
+      "symbol": "ARID1A",
+      "biomarker_name": "ARID1A oncogenic mutation",
+      "drug_name": "Ezh2 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000117713",
+      "symbol": "ARID1A",
+      "biomarker_name": "ARID1A oncogenic mutation",
+      "drug_name": "Parp Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000068078",
+      "symbol": "FGFR3",
+      "biomarker_name": "FGFR3 (V555M)",
+      "drug_name": "Fgfr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Myeloma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000149311",
+      "symbol": "ATM",
+      "biomarker_name": "ATM oncogenic mutation",
+      "drug_name": "Atr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000149311",
+      "symbol": "ATM",
+      "biomarker_name": "ATM oncogenic mutation",
+      "drug_name": "Dna-pkc Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lymphoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000149311",
+      "symbol": "ATM",
+      "biomarker_name": "ATM oncogenic mutation",
+      "drug_name": "Parp Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastric carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000149311",
+      "symbol": "ATM",
+      "biomarker_name": "ATM oncogenic mutation",
+      "drug_name": "Cisplatin",
+      "drug_chembl_id": "CHEMBL11359",
+      "response_class": "Drug-Response",
+      "cancer_type": "Bladder carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000149311",
+      "symbol": "ATM",
+      "biomarker_name": "ATM oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastric carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000149311",
+      "symbol": "ATM",
+      "biomarker_name": "ATM oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Prostate adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000149311",
+      "symbol": "ATM",
+      "biomarker_name": "ATM oncogenic mutation",
+      "drug_name": "Temozolomide",
+      "drug_chembl_id": "CHEMBL810",
+      "response_class": "Drug-Response",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000175054",
+      "symbol": "ATR",
+      "biomarker_name": "ATR oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000175054",
+      "symbol": "ATR",
+      "biomarker_name": "ATR oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000175054",
+      "symbol": "ATR",
+      "biomarker_name": "ATR oncogenic mutation",
+      "drug_name": "Temozolomide",
+      "drug_chembl_id": "CHEMBL810",
+      "response_class": "Drug-Response",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000163930",
+      "symbol": "BAP1",
+      "biomarker_name": "BAP1 oncogenic mutation",
+      "drug_name": "Ezh2 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Mesothelioma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000163930",
+      "symbol": "BAP1",
+      "biomarker_name": "BAP1 oncogenic mutation",
+      "drug_name": "Hdac Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000163930",
+      "symbol": "BAP1",
+      "biomarker_name": "BAP1 oncogenic mutation",
+      "drug_name": "Parp Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Renal carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000163930",
+      "symbol": "BAP1",
+      "biomarker_name": "BAP1 oncogenic mutation",
+      "drug_name": "Parp Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000183337",
+      "symbol": "BCOR",
+      "biomarker_name": "BCOR oncogenic mutation",
+      "drug_name": "Enzastaurin",
+      "drug_chembl_id": "CHEMBL300138",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastric carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000162434",
+      "symbol": "JAK1",
+      "biomarker_name": "JAK1 oncogenic mutation",
+      "drug_name": "Pd1 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000162434",
+      "symbol": "JAK1",
+      "biomarker_name": "JAK1 oncogenic mutation",
+      "drug_name": "Pd1 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000096968",
+      "symbol": "JAK2",
+      "biomarker_name": "JAK2 oncogenic mutation",
+      "drug_name": "Pd1 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Braf Inhibitor + Cdk2/4 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600)",
+      "drug_name": "Braf Inhibitor + Egfr Mab Inhibitor +/- Pi3k Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Braf Inhibitor + Hsp90 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Braf Inhibitor + Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Thyroid carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Braf Inhibitor + Pi3k Pathway Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (L597R)",
+      "drug_name": "Braf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Braf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Braf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000133703",
+      "symbol": "KRAS",
+      "biomarker_name": "KRAS oncogenic mutation",
+      "drug_name": "Pi3k Pathway Inhibitor + Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Resistant",
+      "cancer_type": "Pancreatic carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Erk Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (G469A)",
+      "drug_name": "Erk Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Head and neck squamous cell carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (L485W)",
+      "drug_name": "Erk Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Biliary tract cancer",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Erk Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Thyroid carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF inframe deletion (L485),inframe deletion (P490)",
+      "drug_name": "Pan-raf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Pan-raf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (K601R,L597R,V600R)",
+      "drug_name": "Trametinib",
+      "drug_chembl_id": "CHEMBL2103875",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000133703",
+      "symbol": "KRAS",
+      "biomarker_name": "KRAS (G13D)",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Resistant",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "Drug-Response",
+      "cancer_type": "Thyroid carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600R)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Trametinib",
+      "drug_chembl_id": "CHEMBL2103875",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "Drug-Response",
+      "cancer_type": "Neuroendocrine tumor",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Trametinib",
+      "drug_chembl_id": "CHEMBL2103875",
+      "response_class": "Drug-Response",
+      "cancer_type": "Neuroendocrine tumor",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Trametinib",
+      "drug_chembl_id": "CHEMBL2103875",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E,V600K)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E,V600K)",
+      "drug_name": "Trametinib",
+      "drug_chembl_id": "CHEMBL2103875",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (G466V)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (Y472C)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600)",
+      "drug_name": "Irinotecan",
+      "drug_chembl_id": "CHEMBL481",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600)",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000133703",
+      "symbol": "KRAS",
+      "biomarker_name": "KRAS oncogenic mutation",
+      "drug_name": "Selumetinib",
+      "drug_chembl_id": "CHEMBL1614701",
+      "response_class": "Resistant",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600)",
+      "drug_name": "Panitumumab",
+      "drug_chembl_id": "CHEMBL1201827",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600)",
+      "drug_name": "Byl719",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Panitumumab",
+      "drug_chembl_id": "CHEMBL1201827",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Plx4720",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Malignant astrocytoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Selumetinib",
+      "drug_chembl_id": "CHEMBL1614701",
+      "response_class": "Drug-Response",
+      "cancer_type": "Pediatric glioma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (D594G,G469E)",
+      "drug_name": "Sorafenib",
+      "drug_chembl_id": "CHEMBL1336",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000213281",
+      "symbol": "NRAS",
+      "biomarker_name": "NRAS (12,13,59,61,117,146)",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600D,V600K,V600M,V600G,V600R)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Hairy-Cell leukemia",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Myeloma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Malignant astrocytoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Thyroid carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E,V600D,V600K,V600M,V600G,V600R)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E,V600D,V600K,V600M,V600G,V600R)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lagerhans cell histiocytosis",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E,V600D,V600K,V600M,V600G,V600R)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Erdheim-Chester histiocytosis",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E,V600K)",
+      "drug_name": "Vemurafenib",
+      "drug_chembl_id": "CHEMBL1229517",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E,V600K)",
+      "drug_name": "Cobimetinib",
+      "drug_chembl_id": "CHEMBL2146883",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012048",
+      "symbol": "BRCA1",
+      "biomarker_name": "BRCA1 oncogenic mutation",
+      "drug_name": "Parp Inhibitor + Chemotherapys",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012048",
+      "symbol": "BRCA1",
+      "biomarker_name": "BRCA1 oncogenic mutation",
+      "drug_name": "Parp Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Pancreatic carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012048",
+      "symbol": "BRCA1",
+      "biomarker_name": "BRCA1 oncogenic mutation",
+      "drug_name": "Wee1 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012048",
+      "symbol": "BRCA1",
+      "biomarker_name": "BRCA1 oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012048",
+      "symbol": "BRCA1",
+      "biomarker_name": "BRCA1 oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Prostate adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012048",
+      "symbol": "BRCA1",
+      "biomarker_name": "BRCA1 oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012048",
+      "symbol": "BRCA1",
+      "biomarker_name": "BRCA1 oncogenic mutation",
+      "drug_name": "Platinum Agent",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012048",
+      "symbol": "BRCA1",
+      "biomarker_name": "BRCA1 oncogenic mutation",
+      "drug_name": "Platinum Agent",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012048",
+      "symbol": "BRCA1",
+      "biomarker_name": "BRCA1 oncogenic mutation",
+      "drug_name": "Rucaparib",
+      "drug_chembl_id": "CHEMBL1173055",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012048",
+      "symbol": "BRCA1",
+      "biomarker_name": "BRCA1 oncogenic mutation",
+      "drug_name": "Veliparib",
+      "drug_chembl_id": "CHEMBL506871",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012048",
+      "symbol": "BRCA1",
+      "biomarker_name": "BRCA1 oncogenic mutation",
+      "drug_name": "Cisplatin",
+      "drug_chembl_id": "CHEMBL11359",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000139618",
+      "symbol": "BRCA2",
+      "biomarker_name": "BRCA2 oncogenic mutation",
+      "drug_name": "Parp Inhibitor + Chemotherapys",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000139618",
+      "symbol": "BRCA2",
+      "biomarker_name": "BRCA2 oncogenic mutation",
+      "drug_name": "Pd1 Ab Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000139618",
+      "symbol": "BRCA2",
+      "biomarker_name": "BRCA2 oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000139618",
+      "symbol": "BRCA2",
+      "biomarker_name": "BRCA2 oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Prostate adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000139618",
+      "symbol": "BRCA2",
+      "biomarker_name": "BRCA2 oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000139618",
+      "symbol": "BRCA2",
+      "biomarker_name": "BRCA2 oncogenic mutation",
+      "drug_name": "Platinum Agent",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000139618",
+      "symbol": "BRCA2",
+      "biomarker_name": "BRCA2 oncogenic mutation",
+      "drug_name": "Platinum Agent",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000139618",
+      "symbol": "BRCA2",
+      "biomarker_name": "BRCA2 oncogenic mutation",
+      "drug_name": "Platinum Agent",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Pancreatic carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000139618",
+      "symbol": "BRCA2",
+      "biomarker_name": "BRCA2 oncogenic mutation",
+      "drug_name": "Rucaparib",
+      "drug_chembl_id": "CHEMBL1173055",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000139618",
+      "symbol": "BRCA2",
+      "biomarker_name": "BRCA2 oncogenic mutation",
+      "drug_name": "Veliparib",
+      "drug_chembl_id": "CHEMBL506871",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000139618",
+      "symbol": "BRCA2",
+      "biomarker_name": "BRCA2 oncogenic mutation",
+      "drug_name": "Cisplatin",
+      "drug_chembl_id": "CHEMBL11359",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000110395",
+      "symbol": "CBL",
+      "biomarker_name": "CBL (Y371H,C384R)",
+      "drug_name": "Jak Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Myelodisplasic proliferative syndrome",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000110395",
+      "symbol": "CBL",
+      "biomarker_name": "CBL (Y371H,C384R)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Myelodisplasic proliferative syndrome",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000133703",
+      "symbol": "KRAS",
+      "biomarker_name": "KRAS (12,13)",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000133703",
+      "symbol": "KRAS",
+      "biomarker_name": "KRAS oncogenic mutation",
+      "drug_name": "Egfr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000133703",
+      "symbol": "KRAS",
+      "biomarker_name": "KRAS oncogenic mutation",
+      "drug_name": "Egfr Mab Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Gastric carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000039068",
+      "symbol": "CDH1",
+      "biomarker_name": "CDH1 oncogenic mutation",
+      "drug_name": "Bicalutamide",
+      "drug_chembl_id": "CHEMBL409",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000167258",
+      "symbol": "CDK12",
+      "biomarker_name": "CDK12 oncogenic mutation",
+      "drug_name": "Parp Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000135446",
+      "symbol": "CDK4",
+      "biomarker_name": "CDK4 oncogenic mutation",
+      "drug_name": "Lee011",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Liposarcoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000135446",
+      "symbol": "CDK4",
+      "biomarker_name": "CDK4 oncogenic mutation",
+      "drug_name": "Lee011",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lymphoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000135446",
+      "symbol": "CDK4",
+      "biomarker_name": "CDK4 oncogenic mutation",
+      "drug_name": "Lee011",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000105810",
+      "symbol": "CDK6",
+      "biomarker_name": "CDK6 oncogenic mutation",
+      "drug_name": "Lee011",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Liposarcoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000105810",
+      "symbol": "CDK6",
+      "biomarker_name": "CDK6 oncogenic mutation",
+      "drug_name": "Lee011",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lymphoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000105810",
+      "symbol": "CDK6",
+      "biomarker_name": "CDK6 oncogenic mutation",
+      "drug_name": "Lee011",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000124762",
+      "symbol": "CDKN1A",
+      "biomarker_name": "CDKN1A oncogenic mutation",
+      "drug_name": "Cdk2/4 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000111276",
+      "symbol": "CDKN1B",
+      "biomarker_name": "CDKN1B oncogenic mutation",
+      "drug_name": "Cdk2/4 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000147889",
+      "symbol": "CDKN2A",
+      "biomarker_name": "CDKN2A oncogenic mutation",
+      "drug_name": "Cdk4/6 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000147889",
+      "symbol": "CDKN2A",
+      "biomarker_name": "CDKN2A oncogenic mutation",
+      "drug_name": "Cdk4/6 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000147889",
+      "symbol": "CDKN2A",
+      "biomarker_name": "CDKN2A oncogenic mutation",
+      "drug_name": "Cdk4/6 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000147889",
+      "symbol": "CDKN2A",
+      "biomarker_name": "CDKN2A oncogenic mutation",
+      "drug_name": "Ilorasertib",
+      "drug_chembl_id": "CHEMBL1980297",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000147883",
+      "symbol": "CDKN2B",
+      "biomarker_name": "CDKN2B oncogenic mutation",
+      "drug_name": "Cdk4/6 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000147883",
+      "symbol": "CDKN2B",
+      "biomarker_name": "CDKN2B oncogenic mutation",
+      "drug_name": "Cdk4/6 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000123080",
+      "symbol": "CDKN2C",
+      "biomarker_name": "CDKN2C oncogenic mutation",
+      "drug_name": "Cdk2 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000123080",
+      "symbol": "CDKN2C",
+      "biomarker_name": "CDKN2C oncogenic mutation",
+      "drug_name": "Cdk2 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000183765",
+      "symbol": "CHEK2",
+      "biomarker_name": "CHEK2 oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Prostate adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000169032",
+      "symbol": "MAP2K1",
+      "biomarker_name": "MAP2K1 (P124)",
+      "drug_name": "Braf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000169032",
+      "symbol": "MAP2K1",
+      "biomarker_name": "MAP2K1 (Q56P,P124S,P124L;C121S)",
+      "drug_name": "Braf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000169032",
+      "symbol": "MAP2K1",
+      "biomarker_name": "MAP2K1 oncogenic mutation",
+      "drug_name": "Egfr Mab Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000169032",
+      "symbol": "MAP2K1",
+      "biomarker_name": "MAP2K1 (I99T,L115,G128D,F129L,V211D,L215P,I103N,K104N,I111N,H119P,E120D,F133L,P124,D67N)",
+      "drug_name": "Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000169032",
+      "symbol": "MAP2K1",
+      "biomarker_name": "MAP2K1 (P124L,K57N,C121S)",
+      "drug_name": "Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000169032",
+      "symbol": "MAP2K1",
+      "biomarker_name": "MAP2K1 (Q56P,P124S,P124L)",
+      "drug_name": "Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000182578",
+      "symbol": "CSF1R",
+      "biomarker_name": "CSF1R (Y571D)",
+      "drug_name": "Imatinib",
+      "drug_chembl_id": "CHEMBL941",
+      "response_class": "Drug-Response",
+      "cancer_type": "Myelodisplasic proliferative syndrome",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000119535",
+      "symbol": "CSF3R",
+      "biomarker_name": "CSF3R frameshift variant (D771),frameshift variant (S783)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Atypical chronic myeloid leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000126934",
+      "symbol": "MAP2K2",
+      "biomarker_name": "MAP2K2 (Q60P)",
+      "drug_name": "Braf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000168036",
+      "symbol": "CTNNB1",
+      "biomarker_name": "CTNNB1 (H36Y,S37C,S37Y,D32V)",
+      "drug_name": "Everolimus",
+      "drug_chembl_id": "CHEMBL1908360",
+      "response_class": "Drug-Response",
+      "cancer_type": "Endometrial carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000168036",
+      "symbol": "CTNNB1",
+      "biomarker_name": "CTNNB1 (H36Y,S37C,S37Y,D32V)",
+      "drug_name": "Letrozole",
+      "drug_chembl_id": "CHEMBL1444",
+      "response_class": "Drug-Response",
+      "cancer_type": "Endometrial carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000126934",
+      "symbol": "MAP2K2",
+      "biomarker_name": "MAP2K2 (V35M,L46F,N126D,C125S)",
+      "drug_name": "Braf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000162733",
+      "symbol": "DDR2",
+      "biomarker_name": "DDR2 (I638F,L239R,G253C,G774V,L63V,G505S)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Squamous cell lung carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000162733",
+      "symbol": "DDR2",
+      "biomarker_name": "DDR2 (S768R)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Squamous cell lung carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000162733",
+      "symbol": "DDR2",
+      "biomarker_name": "DDR2 (S768R)",
+      "drug_name": "Erlotinib",
+      "drug_chembl_id": "CHEMBL553",
+      "response_class": "Drug-Response",
+      "cancer_type": "Squamous cell lung carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000119772",
+      "symbol": "DNMT3A",
+      "biomarker_name": "DNMT3A oncogenic mutation",
+      "drug_name": "Daunorubicin",
+      "drug_chembl_id": "CHEMBL178",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000188641",
+      "symbol": "DPYD",
+      "biomarker_name": "DPYD splice donor variant",
+      "drug_name": "Capecitabine",
+      "drug_chembl_id": "CHEMBL1773",
+      "response_class": "No-Benefit",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000188641",
+      "symbol": "DPYD",
+      "biomarker_name": "DPYD (I560S,D949V)",
+      "drug_name": "Capecitabine",
+      "drug_chembl_id": "CHEMBL1773",
+      "response_class": "No-Benefit",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000188641",
+      "symbol": "DPYD",
+      "biomarker_name": "DPYD splice donor variant",
+      "drug_name": "Flourouracil",
+      "drug_chembl_id": "",
+      "response_class": "No-Benefit",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000188641",
+      "symbol": "DPYD",
+      "biomarker_name": "DPYD (I560S,D949V)",
+      "drug_name": "Flourouracil",
+      "drug_chembl_id": "",
+      "response_class": "No-Benefit",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000188641",
+      "symbol": "DPYD",
+      "biomarker_name": "DPYD splice donor variant",
+      "drug_name": "Tegafur",
+      "drug_chembl_id": "CHEMBL20883",
+      "response_class": "No-Benefit",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "CPIC guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000188641",
+      "symbol": "DPYD",
+      "biomarker_name": "DPYD (I560S,D949V)",
+      "drug_name": "Tegafur",
+      "drug_chembl_id": "CHEMBL20883",
+      "response_class": "No-Benefit",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "CPIC guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000126934",
+      "symbol": "MAP2K2",
+      "biomarker_name": "MAP2K2 (Q60P)",
+      "drug_name": "Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000126934",
+      "symbol": "MAP2K2",
+      "biomarker_name": "MAP2K2 (V35M,L46F,N126D,C125S)",
+      "drug_name": "Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000105976",
+      "symbol": "MET",
+      "biomarker_name": "MET (D1246V)",
+      "drug_name": "Met Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000196712",
+      "symbol": "NF1",
+      "biomarker_name": "NF1 oncogenic mutation",
+      "drug_name": "Retinoic Acids",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Neuroblastoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (T790M)",
+      "drug_name": "Egfr Inhibitor 3rd Gens",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 19 insertions",
+      "drug_name": "Egfr Tk Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L858R,L861Q,G719A,G719S,G719C,G719D,L747S,S768I,L861P,L861R)",
+      "drug_name": "Egfr Tk Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 19 insertions",
+      "drug_name": "Hsp90 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 20 insertions",
+      "drug_name": "Hsp90 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L858R,L861Q,G719A,G719S,G719C,G719D,L747S,S768I,L861P,L861R)",
+      "drug_name": "Hsp90 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (T790M)",
+      "drug_name": "Hsp90 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 19 insertions",
+      "drug_name": "Mek Inhibitor (alone Or In Combination)s",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L858R,L861Q,G719A,G719S,G719C,G719D,L747S,S768I,L861P,L861R,T790M)",
+      "drug_name": "Mek Inhibitor (alone Or In Combination)s",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (S492R)",
+      "drug_name": "Novel Egfr Mab Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (T790M)",
+      "drug_name": "Rociletinib",
+      "drug_chembl_id": "CHEMBL3545308",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (T790M)",
+      "drug_name": "Hm61713",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 19 deletions",
+      "drug_name": "Afatinib",
+      "drug_chembl_id": "CHEMBL1173655",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 19 insertions",
+      "drug_name": "Afatinib",
+      "drug_chembl_id": "CHEMBL1173655",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L858R,L861Q,G719A,G719S,G719C,G719D,L747S,S768I,L861P,L861Q,L861R)",
+      "drug_name": "Afatinib",
+      "drug_chembl_id": "CHEMBL1173655",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L861Q,G719A,G719S,G719C,G719D,L747S,S768I,L861P,L861Q,L861R)",
+      "drug_name": "Afatinib",
+      "drug_chembl_id": "CHEMBL1173655",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 19 insertions",
+      "drug_name": "Afatinib",
+      "drug_chembl_id": "CHEMBL1173655",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 19 insertions",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L858R,L861Q,G719A,G719S,G719C,G719D,L747S,S768I,L861P,L861R)",
+      "drug_name": "Afatinib",
+      "drug_chembl_id": "CHEMBL1173655",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L858R,L861Q,G719A,G719S,G719C,G719D,L747S,S768I,L861P,L861R)",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (T790M)",
+      "drug_name": "Afatinib",
+      "drug_chembl_id": "CHEMBL1173655",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (T790M)",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (T790M)",
+      "drug_name": "Nimotuzumab",
+      "drug_chembl_id": "CHEMBL2108359",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (P546S)",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Drug-Response",
+      "cancer_type": "Head and neck cancer",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (P753S)",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Drug-Response",
+      "cancer_type": "Head and neck cancer",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (P753S)",
+      "drug_name": "Sirolimus",
+      "drug_chembl_id": "CHEMBL413",
+      "response_class": "Drug-Response",
+      "cancer_type": "Head and neck cancer",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 19 deletions",
+      "drug_name": "Erlotinib",
+      "drug_chembl_id": "CHEMBL553",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 19 insertions",
+      "drug_name": "Erlotinib",
+      "drug_chembl_id": "CHEMBL553",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR inframe insertion (769-770)",
+      "drug_name": "Erlotinib",
+      "drug_chembl_id": "CHEMBL553",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (A289V,R108K,G598V,T263P)",
+      "drug_name": "Erlotinib",
+      "drug_chembl_id": "CHEMBL553",
+      "response_class": "Drug-Response",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000213281",
+      "symbol": "NRAS",
+      "biomarker_name": "NRAS (Q61)",
+      "drug_name": "Braf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (K757R,E746G)",
+      "drug_name": "Erlotinib",
+      "drug_chembl_id": "CHEMBL553",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L858R)",
+      "drug_name": "Erlotinib",
+      "drug_chembl_id": "CHEMBL553",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L858R,L861,G719,S768I)",
+      "drug_name": "Erlotinib",
+      "drug_chembl_id": "CHEMBL553",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000121879",
+      "symbol": "PIK3CA",
+      "biomarker_name": "PIK3CA (E545*)",
+      "drug_name": "Braf Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 19 deletions",
+      "drug_name": "Gefitinib",
+      "drug_chembl_id": "CHEMBL939",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000121879",
+      "symbol": "PIK3CA",
+      "biomarker_name": "PIK3CA oncogenic mutation",
+      "drug_name": "Pi3k Pathway Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Resistant",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L858R,L861Q,G719A,G719S,G719C,G719D,L747S,S768I,L861P,L861Q,L861R)",
+      "drug_name": "Gefitinib",
+      "drug_chembl_id": "CHEMBL939",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L861Q,G719A,G719S,G719C,G719D,L747S,S768I,L861P,L861Q,L861R)",
+      "drug_name": "Gefitinib",
+      "drug_chembl_id": "CHEMBL939",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000051382",
+      "symbol": "PIK3CB",
+      "biomarker_name": "PIK3CB (D1067Y)",
+      "drug_name": "Pi3k Pathway Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (E690K)",
+      "drug_name": "Lapatinib",
+      "drug_chembl_id": "CHEMBL554",
+      "response_class": "Drug-Response",
+      "cancer_type": "Endometrial carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 19 deletions",
+      "drug_name": "Osimertinib",
+      "drug_chembl_id": "CHEMBL3353410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR exon 20 insertions",
+      "drug_name": "Osimertinib",
+      "drug_chembl_id": "CHEMBL3353410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171862",
+      "symbol": "PTEN",
+      "biomarker_name": "PTEN oncogenic mutation",
+      "drug_name": "Egfr Mab Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171862",
+      "symbol": "PTEN",
+      "biomarker_name": "PTEN oncogenic mutation",
+      "drug_name": "Mtor Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Resistant",
+      "cancer_type": "Endometrial carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (L858R)",
+      "drug_name": "Osimertinib",
+      "drug_chembl_id": "CHEMBL3353410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (T790M)",
+      "drug_name": "Osimertinib",
+      "drug_chembl_id": "CHEMBL3353410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (S492R)",
+      "drug_name": "Panitumumab",
+      "drug_chembl_id": "CHEMBL1201827",
+      "response_class": "Drug-Response",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR inframe deletion (6-273)",
+      "drug_name": "Rindopepimut",
+      "drug_chembl_id": "CHEMBL2107863",
+      "response_class": "Drug-Response",
+      "cancer_type": "Glioblastoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000142627",
+      "symbol": "EPHA2",
+      "biomarker_name": "EPHA2 (G391R)",
+      "drug_name": "Mtor Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Squamous cell lung carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000142627",
+      "symbol": "EPHA2",
+      "biomarker_name": "EPHA2 (G391R)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Squamous cell lung carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 proximal exon 20",
+      "drug_name": "Afatinib",
+      "drug_chembl_id": "CHEMBL1173655",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 proximal exon 20",
+      "drug_name": "Lapatinib",
+      "drug_chembl_id": "CHEMBL554",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 proximal exon 20",
+      "drug_name": "Neratinib",
+      "drug_chembl_id": "CHEMBL180022",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 proximal exon 20",
+      "drug_name": "Trastuzumab",
+      "drug_chembl_id": "CHEMBL1201585",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 inframe insertion (A775YVMA),inframe insertion (G776VC)",
+      "drug_name": "Ado-trastuzumab Emtansine",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (V659E,S310F)",
+      "drug_name": "Ado-trastuzumab Emtansine",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (T798I)",
+      "drug_name": "Afatinib",
+      "drug_chembl_id": "CHEMBL1173655",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 oncogenic mutation",
+      "drug_name": "Dacomitinib",
+      "drug_chembl_id": "CHEMBL2105719",
+      "response_class": "Drug-Response",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (D769Y,D769H,R896C,V777L,V842I,G309A)",
+      "drug_name": "Lapatinib",
+      "drug_chembl_id": "CHEMBL554",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (V659E)",
+      "drug_name": "Lapatinib",
+      "drug_chembl_id": "CHEMBL554",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (V659E)",
+      "drug_name": "Lapatinib",
+      "drug_chembl_id": "CHEMBL554",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 inframe deletion (755-759),inframe insertion (780GSP),inframe insertion (781GSP)",
+      "drug_name": "Neratinib",
+      "drug_chembl_id": "CHEMBL180022",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 oncogenic mutation",
+      "drug_name": "Neratinib",
+      "drug_chembl_id": "CHEMBL180022",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (K753E)",
+      "drug_name": "Neratinib",
+      "drug_chembl_id": "CHEMBL180022",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (L755S,G309A,D769Y,D769H,R896C,V777L,V842I)",
+      "drug_name": "Neratinib",
+      "drug_chembl_id": "CHEMBL180022",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (L869R)",
+      "drug_name": "Neratinib",
+      "drug_chembl_id": "CHEMBL180022",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (S310,L755,V777)",
+      "drug_name": "Neratinib",
+      "drug_chembl_id": "CHEMBL180022",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 inframe insertion (P780GSP),inframe insertion (781GSP),inframe insertion (A775YVMA),inframe insertion (G776YVMA)",
+      "drug_name": "Neratinib",
+      "drug_chembl_id": "CHEMBL180022",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 oncogenic mutation",
+      "drug_name": "Tensirolimus",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000118046",
+      "symbol": "STK11",
+      "biomarker_name": "STK11 oncogenic mutation",
+      "drug_name": "Bet Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (D769Y,D769H,R896C,G309E,S310F,S310Y,C311R)",
+      "drug_name": "Trastuzumab",
+      "drug_chembl_id": "CHEMBL1201585",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (D769Y,D769H,R896C,G309E,S310F,S310Y,C311R)",
+      "drug_name": "Trastuzumab",
+      "drug_chembl_id": "CHEMBL1201585",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (G309E,S310F,S310Y,C311R,E321G,C334S)",
+      "drug_name": "Trastuzumab",
+      "drug_chembl_id": "CHEMBL1201585",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141736",
+      "symbol": "ERBB2",
+      "biomarker_name": "ERBB2 (G776L)",
+      "drug_name": "Trastuzumab",
+      "drug_chembl_id": "CHEMBL1201585",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000065361",
+      "symbol": "ERBB3",
+      "biomarker_name": "ERBB3 (P262H,G284R)",
+      "drug_name": "Erbb3 Mab Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000065361",
+      "symbol": "ERBB3",
+      "biomarker_name": "ERBB3 (P262H,G284R,Q809R)",
+      "drug_name": "Pi3k Pathway Inhibitor + Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000065361",
+      "symbol": "ERBB3",
+      "biomarker_name": "ERBB3 (G284R,R103G)",
+      "drug_name": "Afatinib",
+      "drug_chembl_id": "CHEMBL1173655",
+      "response_class": "Drug-Response",
+      "cancer_type": "Bladder carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000065361",
+      "symbol": "ERBB3",
+      "biomarker_name": "ERBB3 (G284R,V104M,R103G)",
+      "drug_name": "Afatinib",
+      "drug_chembl_id": "CHEMBL1173655",
+      "response_class": "Drug-Response",
+      "cancer_type": "Bladder carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000065361",
+      "symbol": "ERBB3",
+      "biomarker_name": "ERBB3 (P262H,G284R,Q809R)",
+      "drug_name": "Lapatinib",
+      "drug_chembl_id": "CHEMBL554",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000065361",
+      "symbol": "ERBB3",
+      "biomarker_name": "ERBB3 (P262H,G284R)",
+      "drug_name": "Pertuzumab",
+      "drug_chembl_id": "CHEMBL2007641",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000065361",
+      "symbol": "ERBB3",
+      "biomarker_name": "ERBB3 (P262H,G284R,Q809R)",
+      "drug_name": "Trastuzumab",
+      "drug_chembl_id": "CHEMBL1201585",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000178568",
+      "symbol": "ERBB4",
+      "biomarker_name": "ERBB4 (E317K,E452K,R544W,R393W,E872K)",
+      "drug_name": "Lapatinib",
+      "drug_chembl_id": "CHEMBL554",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012061",
+      "symbol": "ERCC1",
+      "biomarker_name": "ERCC1 oncogenic mutation",
+      "drug_name": "Parp Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000012061",
+      "symbol": "ERCC1",
+      "biomarker_name": "ERCC1 oncogenic mutation",
+      "drug_name": "Cisplatin",
+      "drug_chembl_id": "CHEMBL11359",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141510",
+      "symbol": "TP53",
+      "biomarker_name": "TP53 oncogenic mutation",
+      "drug_name": "Mdm2 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Liposarcoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000104884",
+      "symbol": "ERCC2",
+      "biomarker_name": "ERCC2 oncogenic mutation",
+      "drug_name": "Cisplatin",
+      "drug_chembl_id": "CHEMBL11359",
+      "response_class": "Drug-Response",
+      "cancer_type": "Bladder carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000175595",
+      "symbol": "ERCC4",
+      "biomarker_name": "ERCC4 oncogenic mutation",
+      "drug_name": "Cisplatin",
+      "drug_chembl_id": "CHEMBL11359",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000225830",
+      "symbol": "ERCC6",
+      "biomarker_name": "ERCC6 oncogenic mutation",
+      "drug_name": "Cisplatin",
+      "drug_chembl_id": "CHEMBL11359",
+      "response_class": "Drug-Response",
+      "cancer_type": "Ovarian carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000091831",
+      "symbol": "ESR1",
+      "biomarker_name": "ESR1 (E380Q,537,538,L536,P535H)",
+      "drug_name": "Gdc-0810",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000198400",
+      "symbol": "NTRK1",
+      "biomarker_name": "NTRK1 (G595R,G667C)",
+      "drug_name": "Entrectinib",
+      "drug_chembl_id": "CHEMBL1983268",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000091831",
+      "symbol": "ESR1",
+      "biomarker_name": "ESR1 oncogenic mutation",
+      "drug_name": "Fluvestrant",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000178568",
+      "symbol": "ERBB4",
+      "biomarker_name": "ERBB4 (H809G)",
+      "drug_name": "Lapatinib",
+      "drug_chembl_id": "CHEMBL554",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (T315I)",
+      "drug_name": "Nilotinib",
+      "drug_chembl_id": "CHEMBL255863",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Chronic myeloid leukemia",
+      "clinical_confidence": "European LeukemiaNet guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (T315I)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Chronic myeloid leukemia",
+      "clinical_confidence": "European LeukemiaNet guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000106462",
+      "symbol": "EZH2",
+      "biomarker_name": "EZH2 (Y641,A677)",
+      "drug_name": "Epz-005687",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lymphoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000106462",
+      "symbol": "EZH2",
+      "biomarker_name": "EZH2 (Y641,A677)",
+      "drug_name": "Epz-6438",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lymphoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000187741",
+      "symbol": "FANCA",
+      "biomarker_name": "FANCA oncogenic mutation",
+      "drug_name": "Olaparib",
+      "drug_chembl_id": "CHEMBL521686",
+      "response_class": "Drug-Response",
+      "cancer_type": "Prostate adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000158169",
+      "symbol": "FANCC",
+      "biomarker_name": "FANCC oncogenic mutation",
+      "drug_name": "Cisplatin",
+      "drug_chembl_id": "CHEMBL11359",
+      "response_class": "Drug-Response",
+      "cancer_type": "Bladder carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000083857",
+      "symbol": "FAT1",
+      "biomarker_name": "FAT1 oncogenic mutation",
+      "drug_name": "Bet Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Head and neck squamous cell carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000109670",
+      "symbol": "FBXW7",
+      "biomarker_name": "FBXW7 oncogenic mutation",
+      "drug_name": "Steroids",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute lymphoblastic leukemia",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141510",
+      "symbol": "TP53",
+      "biomarker_name": "TP53 oncogenic mutation",
+      "drug_name": "Abemaciclib",
+      "drug_chembl_id": "CHEMBL3301610",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000169083",
+      "symbol": "AR",
+      "biomarker_name": "AR (L702H,T878A)",
+      "drug_name": "Abiraterone",
+      "drug_chembl_id": "CHEMBL254328",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Prostate adenocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000066468",
+      "symbol": "FGFR2",
+      "biomarker_name": "FGFR2 inframe insertion (A266),inframe insertion (S267)",
+      "drug_name": "Fgfr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000066468",
+      "symbol": "FGFR2",
+      "biomarker_name": "FGFR2 (S252W,N550K)",
+      "drug_name": "Fgfr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Endometrial carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000066468",
+      "symbol": "FGFR2",
+      "biomarker_name": "FGFR2 (V565I)",
+      "drug_name": "Fgfr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Endometrial carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000066468",
+      "symbol": "FGFR2",
+      "biomarker_name": "FGFR2 (W290C,S320C,K660N)",
+      "drug_name": "Fgfr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Squamous cell lung carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK (I1171T)",
+      "drug_name": "Alectinib",
+      "drug_chembl_id": "CHEMBL1738797",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000066468",
+      "symbol": "FGFR2",
+      "biomarker_name": "FGFR2 (M536I,M538I,I548V,N550,E566G,L618M,K660E)",
+      "drug_name": "Ponatinib",
+      "drug_chembl_id": "CHEMBL1171837",
+      "response_class": "Drug-Response",
+      "cancer_type": "Endometrial carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000068078",
+      "symbol": "FGFR3",
+      "biomarker_name": "FGFR3 oncogenic mutation",
+      "drug_name": "Fgfr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Bladder carcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000068078",
+      "symbol": "FGFR3",
+      "biomarker_name": "FGFR3 (K650,Y373C)",
+      "drug_name": "Fgfr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Myeloma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000068078",
+      "symbol": "FGFR3",
+      "biomarker_name": "FGFR3 (S249C,G691R)",
+      "drug_name": "Fgfr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000169083",
+      "symbol": "AR",
+      "biomarker_name": "AR (F877L)",
+      "drug_name": "Arn-509",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Prostate adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000068078",
+      "symbol": "FGFR3",
+      "biomarker_name": "FGFR3 (K650)",
+      "drug_name": "Bortezomib",
+      "drug_chembl_id": "CHEMBL325041",
+      "response_class": "Drug-Response",
+      "cancer_type": "Myeloma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000160867",
+      "symbol": "FGFR4",
+      "biomarker_name": "FGFR4 (N535,V550)",
+      "drug_name": "Fgfr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Rhabdomyosarcoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000154803",
+      "symbol": "FLCN",
+      "biomarker_name": "FLCN oncogenic mutation",
+      "drug_name": "Everolimus",
+      "drug_chembl_id": "CHEMBL1908360",
+      "response_class": "Drug-Response",
+      "cancer_type": "Renal carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000068078",
+      "symbol": "FGFR3",
+      "biomarker_name": "FGFR3 (Y373C)",
+      "drug_name": "Bortezomib",
+      "drug_chembl_id": "CHEMBL325041",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Myeloma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000122025",
+      "symbol": "FLT3",
+      "biomarker_name": "FLT3-ITD",
+      "drug_name": "Flt3 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000122025",
+      "symbol": "FLT3",
+      "biomarker_name": "FLT3 (F691)",
+      "drug_name": "Novel Flt3 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000122025",
+      "symbol": "FLT3",
+      "biomarker_name": "FLT3 (N676)",
+      "drug_name": "Crenolanib",
+      "drug_chembl_id": "CHEMBL2105728",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000122025",
+      "symbol": "FLT3",
+      "biomarker_name": "FLT3 (D835)",
+      "drug_name": "Lestaurtinib",
+      "drug_chembl_id": "CHEMBL603469",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000122025",
+      "symbol": "FLT3",
+      "biomarker_name": "FLT3 (D835)",
+      "drug_name": "Midostaurin",
+      "drug_chembl_id": "CHEMBL608533",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000122025",
+      "symbol": "FLT3",
+      "biomarker_name": "FLT3 (N676)",
+      "drug_name": "Midostaurin",
+      "drug_chembl_id": "CHEMBL608533",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000097007",
+      "symbol": "ABL1",
+      "biomarker_name": "ABL1 (T315I)",
+      "drug_name": "Bosutinib",
+      "drug_chembl_id": "CHEMBL288441",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Chronic myeloid leukemia",
+      "clinical_confidence": "European LeukemiaNet guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000122025",
+      "symbol": "FLT3",
+      "biomarker_name": "FLT3-ITD",
+      "drug_name": "Quizartinib",
+      "drug_chembl_id": "CHEMBL576982",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000122025",
+      "symbol": "FLT3",
+      "biomarker_name": "FLT3-ITD",
+      "drug_name": "Sorafenib",
+      "drug_chembl_id": "CHEMBL1336",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000122025",
+      "symbol": "FLT3",
+      "biomarker_name": "FLT3-ITD",
+      "drug_name": "Azacytidine",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000196712",
+      "symbol": "NF1",
+      "biomarker_name": "NF1 oncogenic mutation",
+      "drug_name": "Cediranib",
+      "drug_chembl_id": "CHEMBL491473",
+      "response_class": "Resistant",
+      "cancer_type": "Plexiform neurofibroma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK (G1123S)",
+      "drug_name": "Ceritinib",
+      "drug_chembl_id": "CHEMBL2403108",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000160211",
+      "symbol": "G6PD",
+      "biomarker_name": "G6PD (S218F)",
+      "drug_name": "Dabrafenib",
+      "drug_chembl_id": "CHEMBL2028663",
+      "response_class": "EFO_0005558",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000107485",
+      "symbol": "GATA3",
+      "biomarker_name": "GATA3 oncogenic mutation",
+      "drug_name": "Aromatase Ihibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000047936",
+      "symbol": "ROS1",
+      "biomarker_name": "ROS1 (S1986Y,S1986F)",
+      "drug_name": "Ceritinib",
+      "drug_chembl_id": "CHEMBL2403108",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000088256",
+      "symbol": "GNA11",
+      "biomarker_name": "GNA11 (Q209L,Q209P)",
+      "drug_name": "Pi3k Pathway Inhibitor + Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000088256",
+      "symbol": "GNA11",
+      "biomarker_name": "GNA11 (Q209L,Q209P)",
+      "drug_name": "Selumetinib",
+      "drug_chembl_id": "CHEMBL1614701",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000088256",
+      "symbol": "GNA11",
+      "biomarker_name": "GNA11 (Q209L,Q209P)",
+      "drug_name": "Vorinostat",
+      "drug_chembl_id": "CHEMBL98",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000156052",
+      "symbol": "GNAQ",
+      "biomarker_name": "GNAQ (Q209)",
+      "drug_name": "Hdac Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000156052",
+      "symbol": "GNAQ",
+      "biomarker_name": "GNAQ (Q209)",
+      "drug_name": "Pi3k Pathway Inhibitor + Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000156052",
+      "symbol": "GNAQ",
+      "biomarker_name": "GNAQ (Q209)",
+      "drug_name": "Pkc Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000156052",
+      "symbol": "GNAQ",
+      "biomarker_name": "GNAQ (Q209)",
+      "drug_name": "Selumetinib",
+      "drug_chembl_id": "CHEMBL1614701",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000087460",
+      "symbol": "GNAS",
+      "biomarker_name": "GNAS (R201)",
+      "drug_name": "Jak Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157764",
+      "symbol": "BRAF",
+      "biomarker_name": "BRAF (V600E)",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000174775",
+      "symbol": "HRAS",
+      "biomarker_name": "HRAS oncogenic mutation",
+      "drug_name": "Mek Inhibitor +/- Mtor Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000174775",
+      "symbol": "HRAS",
+      "biomarker_name": "HRAS oncogenic mutation",
+      "drug_name": "Mtor Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cervical squamous cell carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000174775",
+      "symbol": "HRAS",
+      "biomarker_name": "HRAS oncogenic mutation",
+      "drug_name": "Pi3k Pathway Inhibitor + Mek Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cervical carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000174775",
+      "symbol": "HRAS",
+      "biomarker_name": "HRAS oncogenic mutation",
+      "drug_name": "Tipifarnib",
+      "drug_chembl_id": "CHEMBL289228",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000138413",
+      "symbol": "IDH1",
+      "biomarker_name": "IDH1 oncogenic mutation",
+      "drug_name": "Bcl2 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000138413",
+      "symbol": "IDH1",
+      "biomarker_name": "IDH1 oncogenic mutation",
+      "drug_name": "Idh1 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000138413",
+      "symbol": "IDH1",
+      "biomarker_name": "IDH1 (R132)",
+      "drug_name": "Parp Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000138413",
+      "symbol": "IDH1",
+      "biomarker_name": "IDH1 oncogenic mutation",
+      "drug_name": "Ag-120",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Glioma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000138413",
+      "symbol": "IDH1",
+      "biomarker_name": "IDH1 oncogenic mutation",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cholangiocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000138413",
+      "symbol": "IDH1",
+      "biomarker_name": "IDH1 (R132)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Biliary tract cancer",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000138413",
+      "symbol": "IDH1",
+      "biomarker_name": "IDH1 oncogenic mutation",
+      "drug_name": "Venetoclax",
+      "drug_chembl_id": "CHEMBL3137309",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000182054",
+      "symbol": "IDH2",
+      "biomarker_name": "IDH2 (R140K,R172K)",
+      "drug_name": "Ag-221",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Hematologic malignancies",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000182054",
+      "symbol": "IDH2",
+      "biomarker_name": "IDH2 oncogenic mutation",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cholangiocarcinoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000182054",
+      "symbol": "IDH2",
+      "biomarker_name": "IDH2 (R172)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Biliary tract cancer",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000182054",
+      "symbol": "IDH2",
+      "biomarker_name": "IDH2 oncogenic mutation",
+      "drug_name": "Venetoclax",
+      "drug_chembl_id": "CHEMBL3137309",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (S464L,G465R,I491M)",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000146648",
+      "symbol": "EGFR",
+      "biomarker_name": "EGFR (S492R,G465R,R451C,K467T)",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000109452",
+      "symbol": "INPP4B",
+      "biomarker_name": "INPP4B oncogenic mutation",
+      "drug_name": "Pi3k Pathway Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Breast adenocarcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000133703",
+      "symbol": "KRAS",
+      "biomarker_name": "KRAS oncogenic mutation",
+      "drug_name": "Ezh2 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000133703",
+      "symbol": "KRAS",
+      "biomarker_name": "KRAS oncogenic mutation",
+      "drug_name": "Pi3k Pathway Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Endometrial carcinoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000162434",
+      "symbol": "JAK1",
+      "biomarker_name": "JAK1 (S646F;R683)",
+      "drug_name": "Ruxolitinib",
+      "drug_chembl_id": "CHEMBL1789941",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute lymphoblastic leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000096968",
+      "symbol": "JAK2",
+      "biomarker_name": "JAK2 (V617F)",
+      "drug_name": "Jak Inhibitor (alone Or In Combination)s",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000213281",
+      "symbol": "NRAS",
+      "biomarker_name": "NRAS (12,13,59,61,117,146)",
+      "drug_name": "Panitumumab",
+      "drug_chembl_id": "CHEMBL1201827",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000096968",
+      "symbol": "JAK2",
+      "biomarker_name": "JAK2 (V617F)",
+      "drug_name": "Ruxolitinib",
+      "drug_chembl_id": "CHEMBL1789941",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000096968",
+      "symbol": "JAK2",
+      "biomarker_name": "JAK2 (V617F)",
+      "drug_name": "Ruxolitinib",
+      "drug_chembl_id": "CHEMBL1789941",
+      "response_class": "Drug-Response",
+      "cancer_type": "Myelofibrosis",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000105639",
+      "symbol": "JAK3",
+      "biomarker_name": "JAK3 (A572V,A573V)",
+      "drug_name": "Jak Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Lymphoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000105639",
+      "symbol": "JAK3",
+      "biomarker_name": "JAK3 (R657Q,I87T,Q501H)",
+      "drug_name": "Jak Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Megakaryoblastic leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000120457",
+      "symbol": "KCNJ5",
+      "biomarker_name": "KCNJ5 (L168R)",
+      "drug_name": "Amiloride",
+      "drug_chembl_id": "CHEMBL945",
+      "response_class": "Drug-Response",
+      "cancer_type": "Adrenal adenoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000120457",
+      "symbol": "KCNJ5",
+      "biomarker_name": "KCNJ5 (L168R)",
+      "drug_name": "Verapamil",
+      "drug_chembl_id": "CHEMBL6966",
+      "response_class": "Drug-Response",
+      "cancer_type": "Adrenal adenoma",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000128052",
+      "symbol": "KDR",
+      "biomarker_name": "KDR (A1065T)",
+      "drug_name": "Vegfr Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 11",
+      "drug_name": "Hsp90 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 9 or 17",
+      "drug_name": "Hsp90 Inhibitors",
+      "drug_chembl_id": "",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT wildtype",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 9,11,13,14 or 17",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT (D816V)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT (D816Y,D816F,D816V)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Any cancer type",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT (N822K)",
+      "drug_name": "Dasatinib",
+      "drug_chembl_id": "CHEMBL5416410",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT inframe deletion (416-422),inframe insertion (416-422)",
+      "drug_name": "Imatinib",
+      "drug_chembl_id": "CHEMBL941",
+      "response_class": "Drug-Response",
+      "cancer_type": "Acute myeloid leukemia",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT inframe deletion (V560)",
+      "drug_name": "Imatinib",
+      "drug_chembl_id": "CHEMBL941",
+      "response_class": "Drug-Response",
+      "cancer_type": "Thymic carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000121879",
+      "symbol": "PIK3CA",
+      "biomarker_name": "PIK3CA oncogenic mutation",
+      "drug_name": "Cetuximab",
+      "drug_chembl_id": "CHEMBL1201577",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Colorectal adenocarcinoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 9,11,13,14 or 17",
+      "drug_name": "Imatinib",
+      "drug_chembl_id": "CHEMBL941",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 9,11,13,14 or 17",
+      "drug_name": "Imatinib",
+      "drug_chembl_id": "CHEMBL941",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 9,11,13,14 or 17",
+      "drug_name": "Imatinib",
+      "drug_chembl_id": "CHEMBL941",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "NCCN guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141510",
+      "symbol": "TP53",
+      "biomarker_name": "TP53 oncogenic mutation",
+      "drug_name": "Cisplatin",
+      "drug_chembl_id": "CHEMBL11359",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Female germ cell tumor",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000141510",
+      "symbol": "TP53",
+      "biomarker_name": "TP53 oncogenic mutation",
+      "drug_name": "Cisplatin",
+      "drug_chembl_id": "CHEMBL11359",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Male germ cell tumor",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK inframe insertion (1151T)",
+      "drug_name": "Crizotinib",
+      "drug_chembl_id": "CHEMBL601719",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Lung adenocarcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT (D820Y)",
+      "drug_name": "Imatinib",
+      "drug_chembl_id": "CHEMBL941",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000171094",
+      "symbol": "ALK",
+      "biomarker_name": "ALK oncogenic mutation",
+      "drug_name": "Crizotinib",
+      "drug_chembl_id": "CHEMBL601719",
+      "response_class": "Responsive/Sensitive",
+      "cancer_type": "Non-small cell lung cancer",
+      "clinical_confidence": "Clinical trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT (Y553N)",
+      "drug_name": "Imatinib",
+      "drug_chembl_id": "CHEMBL941",
+      "response_class": "Drug-Response",
+      "cancer_type": "Thymic carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 9,11,13,14 or 17",
+      "drug_name": "Nilotinib",
+      "drug_chembl_id": "CHEMBL255863",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 17",
+      "drug_name": "Nilotinib",
+      "drug_chembl_id": "CHEMBL255863",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT (D820Y)",
+      "drug_name": "Nilotinib",
+      "drug_chembl_id": "CHEMBL255863",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT (788-828,829-860,550-592)",
+      "drug_name": "Ponatinib",
+      "drug_chembl_id": "CHEMBL1171837",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT (A829P,V654A,T670I)",
+      "drug_name": "Ponatinib",
+      "drug_chembl_id": "CHEMBL1171837",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 9,11,13,14 or 17",
+      "drug_name": "Regorafenib",
+      "drug_chembl_id": "CHEMBL1946170",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT inframe deletion (577-579)",
+      "drug_name": "Sorafenib",
+      "drug_chembl_id": "CHEMBL1336",
+      "response_class": "Drug-Response",
+      "cancer_type": "Thymic carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT wildtype",
+      "drug_name": "Sorafenib",
+      "drug_chembl_id": "CHEMBL1336",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 9 or 11",
+      "drug_name": "Sorafenib",
+      "drug_chembl_id": "CHEMBL1336",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "Early trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT (550-592,627-664,788-828,829-860)",
+      "drug_name": "Sorafenib",
+      "drug_chembl_id": "CHEMBL1336",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 17",
+      "drug_name": "Sorafenib",
+      "drug_chembl_id": "CHEMBL1336",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "Pre-clinical"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT (D820E)",
+      "drug_name": "Sorafenib",
+      "drug_chembl_id": "CHEMBL1336",
+      "response_class": "Drug-Response",
+      "cancer_type": "Thymic carcinoma",
+      "clinical_confidence": "Case report"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT wildtype",
+      "drug_name": "Sunitinib",
+      "drug_chembl_id": "CHEMBL535",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "Late trials"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 9,11,13,14 or 17",
+      "drug_name": "Sunitinib",
+      "drug_chembl_id": "CHEMBL535",
+      "response_class": "Drug-Response",
+      "cancer_type": "Gastrointestinal stromal",
+      "clinical_confidence": "FDA guidelines"
+    },
+    {
+      "ensembl_gene_id": "ENSG00000157404",
+      "symbol": "KIT",
+      "biomarker_name": "KIT mutation in exon 9,11,13,14 or 17",
+      "drug_name": "Sunitinib",
+      "drug_chembl_id": "CHEMBL535",
+      "response_class": "Drug-Response",
+      "cancer_type": "Cutaneous melanoma",
+      "clinical_confidence": "Late trials"
+    }
+  ]
+}

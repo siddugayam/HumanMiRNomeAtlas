@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HumanMiRNomeAtlas (v3.0.0) — Reference Manual &amp; Dynamic Package Documentation</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<script src="vendor/katex/katex.min.js"></script>
+<style>
+  :root {
+    --bg: #ffffff; --canvas: #f8f9fa; --ink: #202124; --ink-2: #5f6368; --line: #dadce0;
+    --accent: #00709b; --emerald: #137333; --crimson: #c5221f;
+    --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    --mono: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--bg); line-height: 1.62; font-size: 14.5px; }
+  .topbar { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); padding: 14px 28px; display: flex; justify-content: space-between; align-items: center; }
+  .topbar a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 13.5px; margin-left: 16px; }
+  .layout { max-width: 1240px; margin: 0 auto; padding: 28px; display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 34px; }
+  @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+  nav.toc { position: sticky; top: 76px; align-self: start; background: var(--canvas); border: 1px solid var(--line); border-radius: 12px; padding: 16px; font-size: 13px; }
+  nav.toc h4 { margin: 0 0 10px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-2); }
+  nav.toc a { display: block; padding: 5px 0; color: var(--ink-2); text-decoration: none; }
+  nav.toc a:hover { color: var(--accent); }
+  h1 { font-size: 24px; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 18px; margin: 30px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 15px; margin: 20px 0 8px; color: var(--accent); }
+  pre { background: #111827; color: #f8fafc; padding: 14px 16px; border-radius: 10px; overflow-x: auto; font-family: var(--mono); font-size: 12.5px; line-height: 1.5; }
+  code { font-family: var(--mono); font-size: 12.5px; background: #f1f5f9; padding: 1px 5px; border-radius: 4px; }
+  pre code { background: transparent; padding: 0; color: inherit; }
+  .arch-box { background: #f8fcff; border: 1px solid #bae6fd; border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 16px; margin: 16px 0; font-size: 13.5px; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 13px; }
+  th, td { border: 1px solid var(--line); padding: 8px 11px; text-align: left; }
+  th { background: var(--canvas); font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div><strong>HumanMiRNomeAtlas</strong> <span style="font-family:var(--mono);font-size:12px;color:var(--ink-2);">v3.0.0 Reference Manual</span></div>
+    <div>
+      <a href="./index.html">&larr; Return to Live Web Workbench</a>
+      <a href="api/v3/index.json" target="_blank">REST API v3</a>
+      <a href="https://github.com/siddugayam/HumanMiRNomeAtlas" target="_blank">GitHub Package</a>
+    </div>
+  </div>
+  <div class="layout">
+    <nav class="toc">
+      <h4>Contents</h4>
+      <a href="#sec-overview">1. Architecture &amp; Six Pillars</a>
+      <a href="#sec-pkg">2. Python Package &amp; CLI</a>
+      <a href="#sec-ode">3. Coupled RK4 Virtual Cell</a>
+      <a href="#sec-3d">4. Dual 3Dmol.js WebGL Viewer</a>
+      <a href="#sec-bench">5. Dynamic Experimental Lab Bench</a>
+      <a href="#sec-api">6. CORS REST API v3 &amp; Shards</a>
+      <a href="#sec-license">7. Licensing &amp; Boundaries</a>
+    </nav>
+    <article>
+      <h1>HumanMiRNomeAtlas (v3.0.0) — Reference Manual</h1>
+      <p style="color:var(--ink-2);">Transparent, installable dynamic Python software package, SHA-256-verified multi-omics/biochemical compendium, dual 3D WebGL structural viewer, and coupled 4th-order Runge-Kutta (<code>RK4</code>) Virtual Cell covering all <strong>1,861</strong> human precursor <em>MIR</em> loci, <strong>2,789</strong> mature <code>hsa-miR-*</code> strands, and <strong>1,398,676</strong> validated human target interactions (GRCh38.p14).</p>
+
+      <h2 id="sec-overview">1. Architecture &amp; Primary Data Layers</h2>
+      <table>
+        <thead><tr><th>Layer</th><th>Primary Public Repositories</th><th>Coverage</th><th>Physical Units &amp; Calibration</th></tr></thead>
+        <tbody>
+          <tr><td>RNA Folding &amp; AGO2-RISC</td><td>miRBase v22.1, Ensembl GRCh38.113, ViennaRNA 2.7.2, AGO2-RBNS</td><td><code>1,861</code> precursors / <code>2,789</code> mature</td><td><code>kcal/mol</code> (37 &deg;C), MID <code>mM</code>, RBNS <code>pM</code>, Dwell <code>s</code></td></tr>
+          <tr><td>Multi-State Turnover &amp; TDMD</td><td>GSE72655 (4sU), GSE129431 (5-EU), GSE236778/263552/318673 (ZSWIM8)</td><td><code>363</code> 4sU/5-EU + <code>573</code> ZSWIM8-profiled (<code>42</code> TDMD)</td><td>Half-life <code>hours</code>, 3'-U/A/Trim <code>%</code>, <code>3,478</code> CLASH peaks</td></tr>
+          <tr><td>Human mRNA &amp; SILAC Protein t<sub>1/2</sub></td><td>Agarwal &amp; Kelley 2022 (48 cohorts) + Mathieson 2018 (primary SILAC)</td><td><code>19,005</code> mRNA (9 lineages) / <code>7,112</code> human SILAC</td><td>Exact physical <code>hours</code> + 3'-UTR <code>ARE/PUM/m6A</code></td></tr>
+          <tr><td>Wet-Lab Transfection &amp; Ribo-seq</td><td>GSE140217 (McGeary 2019 HeLa) + GSE60426 (Eichhorn 2014 Ribo-seq)</td><td><code>16</code> transfected human miRs + <code>4</code> Ribo-seq cohorts</td><td>Natural-log <code>ln(TPM)/ln(2)</code> &amp; <code>&Delta;log2(TE)</code></td></tr>
+          <tr><td>3D Proteome, DepMap &amp; ChEMBL</td><td>UniProtKB, RCSB PDB, AlphaFold v6, OpenTargets/DepMap, ChEMBL</td><td><code>8,969</code> PDB / <code>20,278</code> AF6 / <code>4,858</code> ChEMBL</td><td><code>Chronos</code> gene effect, <code>IC50/Ki/Kd (nM)</code>, <code>LE/LLE</code></td></tr>
+          <tr><td>Oncology &amp; ChIP Regulome</td><td>TCGA PanCanAtlas (32 cancers), 20 Organs, ENCODE/ReMap/JASPAR</td><td><code>23,776</code> cancer profiles / <code>48,051</code> feedback loops</td><td><code>log2FC</code>, HM450 CpG <code>&rho;</code>, Cox OS <code>HR</code></td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="sec-pkg">2. Dynamic Python Package &amp; Command-Line Tools</h2>
+      <p>Install directly from the repository with zero required third-party dependencies (<code>Python &ge; 3.9</code> standard library):</p>
+      <pre><code>git clone https://github.com/siddugayam/HumanMiRNomeAtlas.git
+cd HumanMiRNomeAtlas
+pip install -e .
+
+# Query any miRNA, target gene, seed, or uncapped 1.40M-pair shard:
+humanmirnome-query hsa-miR-130a-3p --target TGFBR1
+humanmirnome-query TGFBR1 --json
+
+# Run coupled 0-96 h RK4 Virtual Cell trajectory simulations:
+humanmirnome-simulate --mirna hsa-miR-130a-3p --target TGFBR1 --context breast --mode mimic2p5 --csv-out rk4.csv
+
+# Profile your own experimental RT-qPCR, small-RNA-seq RPM, or gene-list ORA datasets:
+humanmirnome-profiler --qpcr docs/examples/sample_mdamb231_qpcr_ifa.tsv --mirna hsa-miR-130a-3p
+humanmirnome-profiler --smallrna docs/examples/sample_smallrna_rpm.tsv
+humanmirnome-profiler --ora docs/examples/sample_target_genes.txt</code></pre>
+
+      <h2 id="sec-ode">3. Coupled 4th-Order Runge-Kutta (RK4) Virtual Cell Equations</h2>
+      <div class="arch-box">
+        <strong>Kinetic Lag Principle:</strong> Cytoplasmic mRNA deadenylation (<code>CCR4-NOT</code>) acts on rapid-turnover mRNAs (median <i>t</i><sub>1/2</sub> &approx; 3.8 h), reaching quasi-steady depletion by <code>12–24 h</code> (RT-qPCR window), whereas stable human proteins (<i>t</i><sub>1/2,p</sub> &ge; 24–60 h) require <code>38–72 h</code> before polypeptide pools and cell-viability (<code>MTT</code>) phenotypes equilibrate.
+      </div>
+
+      <h2 id="sec-3d">4. Dual Offline 3Dmol.js WebGL Structural Biology Workbench</h2>
+      <p>Tab 2 pairs the experimental human <strong>AGO2–guide–target ternary complex</strong> (<code>RCSB PDB: 4W5N</code> canonical seed duplex and <code>PDB: 6MDZ</code> 3'-supplementary/TDMD duplex) with any selected target protein's experimental <code>RCSB PDB</code> crystal/cryo-EM structure (highlighting co-crystallized small-molecule ligands) or full-length <code>AlphaFold DB v6</code> structure colored by per-residue <code>pLDDT</code> confidence.</p>
+
+      <h2 id="sec-bench">5. Client-Side Dynamic Experimental Lab Bench</h2>
+      <p>Tab 6 executes 100% client-side in-browser analysis of uploaded or pasted <code>.tsv</code>/<code>.csv</code> experimental tables—requiring zero login and transmitting zero data over the network—including RT-qPCR &amp; immunoblot kinetic lag residual scoring, small-RNA <code>5p:3p</code> cleavage &amp; <code>ZSWIM8</code> TDMD substrate profiling, and exact log-gamma hypergeometric Over-Representation Analysis (<code>BH-FDR</code>).</p>
+
+      <h2 id="sec-api">6. URL Deep-Linking &amp; CORS REST API v3</h2>
+      <p>Every view supports deterministic bookmarkable deep links (for example <code>#mir=hsa-miR-130a-3p&amp;target=TGFBR1&amp;tab=struct3d</code>) and programmatic CORS-open HTTPS access via <a href="examples/humanmirnome_webservice_client.py" download><code>humanmirnome_webservice_client.py</code></a>.</p>
+
+      <h2 id="sec-license">7. Licensing &amp; Wet-Lab Validation Boundaries</h2>
+      <p>Source code is licensed under the <strong>MIT License</strong>; curated atlas tables and API endpoints are licensed under <strong>CC BY 4.0</strong> with full upstream attribution to UniProtKB (<a href="https://www.uniprot.org/help/license">CC BY 4.0</a>), ChEMBL (<a href="https://www.ebi.ac.uk/chembl/">CC BY-SA 3.0</a>), Open Targets (<a href="https://platform-docs.opentargets.org/licence">Open Targets Licence</a>), Broad DepMap, RCSB PDB, AlphaFold DB, NCI GDC / TCGA, and NCBI GEO.</p>
+    </article>
+  </div>
+</body>
+</html>
